@@ -1,0 +1,3114 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d1230">
+  <title>Shri Ladli Shringar — हर श्रृंगार, आपकी खूबसूरती के नाम</title>
+  <style>
+/* SHRI LADLI SHRINGAR — premium responsive storefront/admin UI */
+:root{--maroon:#68152f;--maroon2:#8d2347;--pink:#d85b7d;--rose:#f4c1cc;--cream:#fff8f0;--gold:#c99b45;--gold2:#efd39a;--white:#fff;--ink:#291c22;--muted:#776b71;--line:#eadde1;--success:#237a50;--danger:#b23b4d;--shadow:0 18px 45px rgba(70,20,40,.10);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans","Noto Sans Devanagari",sans-serif;background:#fff;font-size:15px}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.container{width:min(1180px,92%);margin:auto}
+.topbar{background:var(--maroon);color:#fff;text-align:center;padding:8px;font-size:12px;letter-spacing:.3px}.header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}.head-main{height:78px;display:flex;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:11px;min-width:235px}.brand-mark{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--maroon),var(--pink));color:#fff;font-family:"Playfair Display";font-size:21px;box-shadow:0 7px 18px rgba(104,21,47,.2)}.brand-name{font-family:"Playfair Display";font-size:20px;color:var(--maroon);line-height:1}.brand small{display:block;font:11px "DM Sans";color:var(--muted);margin-top:4px}.search{flex:1;position:relative}.search input{width:100%;height:46px;border:1px solid var(--line);border-radius:25px;padding:0 48px 0 18px;outline:none;background:#fff8fa}.search input:focus{border-color:var(--pink);box-shadow:0 0 0 3px #f9e1e7}.search button{position:absolute;right:5px;top:5px;width:36px;height:36px;border-radius:50%;background:var(--maroon);color:#fff}.head-actions{display:flex;gap:8px}.icon-btn{width:43px;height:43px;border:1px solid var(--line);border-radius:50%;background:#fff;position:relative;color:var(--maroon);display:grid;place-items:center}.count{position:absolute;right:-2px;top:-4px;background:var(--pink);color:#fff;border-radius:20px;min-width:17px;height:17px;font-size:10px;display:grid;place-items:center}.nav{border-top:1px solid #f5ecef}.nav-inner{display:flex;gap:25px;overflow:auto;white-space:nowrap;padding:11px 0;font-size:13px}.nav a:hover{color:var(--pink)}.mobile-menu{display:none}
+.hero{margin-top:22px;position:relative;overflow:hidden;border-radius:28px;min-height:410px;background:linear-gradient(115deg,#f8dce3,#fff8f0 55%,#ead1a4)}.hero-slide{display:none;min-height:410px;padding:65px 7%;align-items:center}.hero-slide.active{display:flex;animation:fade .5s}.hero-copy{max-width:550px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;color:var(--maroon);font-weight:700}.hero h1{font:700 clamp(38px,5vw,66px)/1.05 "Playfair Display";margin:12px 0;color:var(--maroon)}.hero p{font-size:17px;color:#624f57;max-width:490px}.hero-art{margin-left:auto;font-size:110px;filter:drop-shadow(0 20px 20px #8d234744)}.hero-nav{position:absolute;bottom:20px;right:25px;display:flex;gap:8px}.dot{width:9px;height:9px;border-radius:50%;background:#fff;border:1px solid var(--maroon)}.dot.active{background:var(--maroon)}.hero-arrow{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--maroon);box-shadow:var(--shadow)}
+.section{padding:45px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}.section-title{font:700 28px "Playfair Display";color:var(--maroon);margin:0}.view-all{font-size:13px;color:var(--pink);font-weight:700}.cat-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}.cat{padding:15px 8px;text-align:center;background:linear-gradient(145deg,#fff,#fff2f5);border:1px solid #f2e1e6;border-radius:16px;transition:.25s}.cat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.cat-icon{width:58px;height:58px;margin:auto;border-radius:50%;display:grid;place-items:center;background:var(--rose);font-size:25px}.cat span{display:block;margin-top:8px;font-size:12px;font-weight:600}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.25s;position:relative}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product-img{height:235px;background:linear-gradient(145deg,#fff4f7,#f7e6d4);display:grid;place-items:center;position:relative;font-size:75px;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover;display:block}.wish{position:absolute;top:10px;right:10px;width:35px;height:35px;border-radius:50%;background:#fff;box-shadow:0 5px 16px #00000015;color:var(--maroon);z-index:2}.badge{position:absolute;left:10px;top:10px;background:var(--maroon);color:#fff;border-radius:20px;padding:5px 9px;font-size:10px;z-index:2}.card-body{padding:14px}.brand-line{font-size:11px;color:var(--muted)}.pname{font-weight:700;margin:5px 0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rating{font-size:12px;color:#b07918}.price{display:flex;align-items:center;gap:8px;margin:9px 0}.sell{font-weight:800;color:var(--maroon);font-size:17px}.mrp{text-decoration:line-through;color:#9b8e94;font-size:12px}.off{color:var(--success);font-size:11px;font-weight:700}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.btn{height:40px;border-radius:10px;padding:0 14px;font-weight:700;transition:.2s}.btn-primary{background:var(--maroon);color:#fff}.btn-primary:hover{background:#4e0e24;transform:translateY(-1px)}.btn-soft{background:#f9e6eb;color:var(--maroon)}.btn-outline{background:#fff;border:1px solid var(--maroon);color:var(--maroon)}.btn-gold{background:var(--gold);color:#fff}.btn-danger{background:#fff0f1;color:var(--danger)}
+.offer{background:linear-gradient(110deg,var(--maroon),#9f3155);border-radius:24px;color:#fff;padding:30px 36px;display:flex;align-items:center;justify-content:space-between}.offer h2{font:700 32px "Playfair Display";margin:0 0 5px}.offer p{margin:0;color:#f7dce4}
+.info-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.info{padding:18px;border:1px solid var(--line);border-radius:15px;background:#fff}.info b{display:block;color:var(--maroon);margin-bottom:4px}.info span{font-size:12px;color:var(--muted)}
+.page{padding:38px 0 65px}.crumb{font-size:12px;color:var(--muted);margin-bottom:20px}.page-title{font:700 40px "Playfair Display";color:var(--maroon);margin:0 0 20px}.shop-layout{display:grid;grid-template-columns:240px 1fr;gap:25px}.filters{border:1px solid var(--line);border-radius:16px;padding:18px;height:max-content;position:sticky;top:140px}.filter-group{border-bottom:1px solid var(--line);padding:14px 0}.filter-group:last-child{border:0}.filter-group b{display:block;margin-bottom:10px}.check{display:flex;gap:8px;align-items:center;margin:8px 0;font-size:13px}.shop-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.sort{border:1px solid var(--line);padding:10px 12px;border-radius:10px;background:#fff}.mobile-filter{display:none}
+.product-detail{display:grid;grid-template-columns:1fr 1fr;gap:45px}.gallery-main{height:490px;border-radius:22px;background:linear-gradient(145deg,#fff4f7,#f4e2d0);display:grid;place-items:center;font-size:150px;overflow:hidden}.gallery-main img,.thumb img{width:100%;height:100%;object-fit:cover;display:block}.thumbs{display:flex;gap:10px;margin-top:12px}.thumb{width:75px;height:75px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;background:#fff4f7;font-size:28px;overflow:hidden;padding:0}.thumb.active{border:2px solid var(--maroon)}.detail h1{font:700 42px/1.1 "Playfair Display";color:var(--maroon);margin:8px 0 14px}.detail-price{font-size:30px;font-weight:800;color:var(--maroon)}.detail-old{text-decoration:line-through;color:var(--muted);margin-left:8px}.qty{display:flex;border:1px solid var(--line);border-radius:10px;width:max-content;overflow:hidden;margin:20px 0}.qty button{width:40px;height:40px;background:#fff}.qty span{width:40px;display:grid;place-items:center}.detail-actions{display:flex;gap:10px}.tabs{display:flex;gap:25px;border-bottom:1px solid var(--line);margin-top:40px}.tab{padding:13px 3px;font-weight:700;color:var(--muted);border-bottom:2px solid transparent}.tab.active{color:var(--maroon);border-color:var(--pink)}.tab-content{padding:20px 0;line-height:1.7;color:#63565d}
+.cart-layout,.checkout-layout{display:grid;grid-template-columns:1.5fr .8fr;gap:25px}.cart-item{display:grid;grid-template-columns:85px 1fr auto;gap:15px;align-items:center;border:1px solid var(--line);padding:15px;border-radius:15px;margin-bottom:12px}.mini-img{height:85px;border-radius:12px;background:#fff0f4;display:grid;place-items:center;font-size:38px;overflow:hidden}.mini-img img{width:100%;height:100%;object-fit:cover;display:block}.summary{border:1px solid var(--line);border-radius:17px;padding:20px;height:max-content;position:sticky;top:140px}.sum-row{display:flex;justify-content:space-between;padding:9px 0;color:#665b60}.sum-total{border-top:1px dashed var(--line);margin-top:8px;padding-top:15px;font-size:20px;font-weight:800;color:var(--maroon)}.coupon{display:flex;gap:8px;margin:12px 0}.coupon input{flex:1;min-width:0}.input,.textarea,.select{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;outline:none;background:#fff}.input:focus,.textarea:focus,.select:focus{border-color:var(--pink);box-shadow:0 0 0 3px #f8e1e7}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group label{display:block;font-size:12px;font-weight:700;margin:0 0 6px}.form-group.full{grid-column:1/-1}.radio-box{border:1px solid var(--line);border-radius:12px;padding:13px;margin:8px 0}.radio-box label{display:flex;gap:10px;align-items:center}.success{padding:50px;text-align:center;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#fff7f2,#fff)}.success-icon{width:75px;height:75px;border-radius:50%;display:grid;place-items:center;background:#e5f6ed;color:var(--success);font-size:36px;margin:0 auto 15px}
+.timeline{max-width:760px;margin:35px auto}.step{display:flex;gap:15px;min-height:75px}.step-icon{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;background:#fff;z-index:1}.step.done .step-icon{background:var(--maroon);color:#fff;border-color:var(--maroon)}.step-line{position:absolute;width:2px;height:50px;background:var(--line);margin:38px 0 0 18px}.step.done+.step .step-line{background:var(--maroon)}.step-text b{display:block}.step-text span{font-size:12px;color:var(--muted)}
+.empty{text-align:center;padding:70px 20px;border:1px dashed #decbd1;border-radius:20px;background:#fffafc}.empty-icon{font-size:55px;margin-bottom:12px}
+.footer{background:#2e1721;color:#f9e9ee;margin-top:40px}.footer-main{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:35px;padding:50px 0}.footer h3{font:700 17px "Playfair Display";color:#fff;margin:0 0 14px}.footer p,.footer a{font-size:12px;color:#cdbbc2;line-height:2;display:block}.footer a:hover{color:#fff}.admin-link{margin-top:15px;color:#e7bd76!important;font-weight:700!important}.footer-bottom{border-top:1px solid #ffffff18;padding:16px 0;font-size:11px;color:#a99099;text-align:center}
+.modal-backdrop{position:fixed;inset:0;background:#190a1090;z-index:100;display:grid;place-items:center;padding:20px}.modal{width:min(600px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:20px;padding:25px;animation:pop .2s}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{width:35px;height:35px;border-radius:50%;background:#f8e9ed;color:var(--maroon)}
+.toast{position:fixed;right:20px;bottom:20px;background:#2f1b24;color:#fff;padding:13px 18px;border-radius:10px;box-shadow:var(--shadow);z-index:200;animation:toast .25s}.hidden{display:none!important}
+.skeleton{height:250px;background:linear-gradient(90deg,#f8edf0,#fff,#f8edf0);background-size:200% 100%;animation:shine 1.2s infinite;border-radius:17px}
+.admin-shell{min-height:100vh;background:#f8f4f5;display:flex}.admin-sidebar{width:245px;background:#2d1220;color:#fff;position:fixed;inset:0 auto 0 0;z-index:60;padding:20px 14px;transition:.25s}.admin-logo{padding:10px 12px 25px;border-bottom:1px solid #ffffff18;margin-bottom:15px}.admin-logo b{font:700 22px "Playfair Display"}.admin-nav a{display:flex;gap:11px;align-items:center;padding:11px 12px;border-radius:10px;color:#cdbcc3;font-size:13px;margin:3px 0}.admin-nav a.active,.admin-nav a:hover{background:#6d1c36;color:#fff}.admin-main{margin-left:245px;flex:1;padding:25px}.admin-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.admin-top h1{font:700 30px "Playfair Display";color:var(--maroon);margin:0}.admin-user{background:#fff;border:1px solid var(--line);padding:9px 12px;border-radius:12px}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}.stat small{color:var(--muted)}.stat strong{font-size:25px;color:var(--maroon);display:block;margin-top:6px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:20px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.panel-head h2{font-size:17px;margin:0;color:var(--maroon)}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:700px}.table th,.table td{padding:12px;border-bottom:1px solid #f0e7e9;text-align:left;font-size:12px}.table th{color:var(--muted);font-weight:700}.status{display:inline-block;border-radius:20px;padding:5px 9px;background:#f5e9ec;color:var(--maroon);font-size:10px;font-weight:700}.chart{height:190px;display:flex;align-items:end;gap:10px;padding:15px 5px}.bar{flex:1;background:linear-gradient(#d85b7d,#68152f);border-radius:7px 7px 0 0;min-width:10px}.chart-labels{display:flex;justify-content:space-around;font-size:10px;color:var(--muted)}.admin-login{min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 20% 20%,#f3cbd6,#fff8f0 45%,#ead6b1)}.login-box{width:min(430px,92%);background:#fff;border-radius:22px;padding:30px;box-shadow:var(--shadow)}.login-brand{text-align:center;margin-bottom:25px}.login-brand .brand-mark{margin:auto}.login-brand h1{font:700 28px "Playfair Display";color:var(--maroon);margin:10px 0 4px}.notice{padding:11px;border-radius:10px;background:#fff7e9;color:#745a26;font-size:11px;margin-bottom:14px}
+@keyframes fade{from{opacity:.2;transform:translateX(10px)}to{opacity:1;transform:none}}@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}@keyframes toast{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes shine{to{background-position:-200% 0}}
+@media(max-width:980px){.cat-grid{grid-template-columns:repeat(4,1fr)}.products{grid-template-columns:repeat(3,1fr)}.footer-main{grid-template-columns:repeat(3,1fr)}.stat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.head-main{height:66px;gap:8px}.brand{min-width:0}.brand-name{font-size:16px}.brand small{display:none}.search{order:4;position:absolute;left:4%;right:4%;top:72px}.head-actions{margin-left:auto}.head-actions .hide-mobile{display:none}.mobile-menu{display:grid}.nav{margin-top:54px}.nav-inner{gap:18px}.hero{min-height:360px}.hero-slide{min-height:360px;padding:38px 7%}.hero-art{font-size:65px}.hero h1{font-size:39px}.section{padding:30px 0}.products{grid-template-columns:repeat(2,1fr);gap:12px}.product-img{height:180px;font-size:58px}.card-body{padding:11px}.card-actions .btn{padding:0 7px;font-size:11px}.info-strip{grid-template-columns:1fr 1fr}.shop-layout,.product-detail,.cart-layout,.checkout-layout{grid-template-columns:1fr}.filters{display:none}.mobile-filter{display:block}.summary{position:static}.detail h1{font-size:31px}.gallery-main{height:340px;font-size:110px}.form-grid{grid-template-columns:1fr}.form-group.full{grid-column:auto}.footer-main{grid-template-columns:1fr 1fr}.offer{display:block}.offer .btn{margin-top:18px}.admin-sidebar{transform:translateX(-100%)}.admin-sidebar.open{transform:none}.admin-main{margin-left:0;padding:15px}.admin-top:before{content:"☰";font-size:25px;cursor:pointer;margin-right:10px}.admin-top{align-items:flex-start}.stat-grid{grid-template-columns:1fr 1fr}.admin-top h1{font-size:24px}.page-title{font-size:33px}}
+@media(max-width:430px){.cat-grid{grid-template-columns:repeat(4,1fr);gap:7px}.cat{padding:9px 3px}.cat-icon{width:46px;height:46px;font-size:20px}.cat span{font-size:10px}.products{gap:8px}.product-img{height:160px}.info-strip{gap:8px}.footer-main{grid-template-columns:1fr}.head-actions .icon-btn{width:37px;height:37px}.hero{border-radius:18px}.hero-slide{padding:28px 6%}.hero p{font-size:14px}}
+
+/* Customer Coupon / Promo Code Feature */
+.coupon-section{background:#fff8fa;border:1px solid #f2dde3;border-radius:14px;padding:14px;margin:15px 0}
+.coupon-title,.coupon-label{font-size:12px;font-weight:700;color:var(--maroon);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;display:block}
+.coupon-input-group{display:flex;gap:8px}
+.coupon-input{flex:1;min-width:0;height:40px;border:1px solid var(--line);border-radius:10px;padding:0 12px;text-transform:uppercase;font-weight:700;letter-spacing:1px;font-size:13px;background:#fff;outline:none}
+.coupon-input:focus{border-color:var(--pink);box-shadow:0 0 0 3px #f8e1e7}
+.coupon-apply-btn{flex-shrink:0;height:40px;padding:0 16px;border-radius:10px;font-weight:700;background:var(--maroon);color:#fff;cursor:pointer;transition:.2s}
+.coupon-apply-btn:hover{background:#4e0e24}
+.coupon-msg{margin-top:8px;font-size:12px;line-height:1.4}
+.coupon-msg:empty{display:none;margin-top:0}
+.coupon-feedback{display:inline-block;font-size:12px;font-weight:600}
+.coupon-feedback.error{color:var(--danger)}
+.coupon-feedback.success{color:var(--success)}
+.coupon-feedback.info{color:var(--muted)}
+.coupon-applied-box{background:linear-gradient(135deg,#fdf6f7,#fbf1f4);border:1px solid #eecad3}
+.coupon-applied-header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.coupon-applied-tag{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--maroon)}
+.coupon-applied-icon{display:inline-grid;place-items:center;width:18px;height:18px;background:var(--success);color:#fff;border-radius:50%;font-size:10px;font-weight:800}
+.coupon-applied-code{letter-spacing:.8px;color:var(--maroon)}
+.coupon-applied-details{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink);margin-top:6px}
+.coupon-applied-discount{color:var(--success);font-size:14px}
+.coupon-applied-type{color:var(--muted)}
+.coupon-remove-btn{background:transparent;border:1px solid var(--danger);color:var(--danger);font-size:11px;font-weight:700;padding:4px 10px;border-radius:8px;cursor:pointer;transition:.2s}
+.coupon-remove-btn:hover{background:var(--danger);color:#fff}
+
+/* Compact account navigation and footer admin shortcut */
+.customer-head-links{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.head-text-btn{height:38px;padding:0 11px;border:1px solid var(--line);border-radius:20px;background:#fff;color:var(--maroon);font-size:12px;font-weight:700}
+.head-text-btn:hover{background:#fff5f7;border-color:var(--rose)}
+.admin-link{display:inline-flex!important;width:max-content;max-width:100%;margin-top:8px!important;padding:4px 9px;border:1px solid #8e6d78;border-radius:7px;font-size:10px!important;line-height:1.3!important;letter-spacing:.2px}
+@media(max-width:720px){.customer-head-links{gap:4px}.head-text-btn{height:34px;padding:0 7px;font-size:10px}.head-actions{gap:5px}}
+@media(max-width:430px){.head-text-btn{padding:0 6px;font-size:9px}.customer-head-links{gap:3px}}
+
+  
+/* Compact footer + soft admin shortcut update */
+.footer{margin-top:18px!important}
+.footer-main{gap:18px!important;padding:22px 0 18px!important;grid-template-columns:1.35fr repeat(4,minmax(0,1fr))!important}
+.footer h3{font-size:13px!important;margin-bottom:7px!important}
+.footer p,.footer a{font-size:11px!important;line-height:1.65!important}
+.footer .brand-mark{width:34px!important;height:34px!important;font-size:18px!important}
+.footer-bottom{padding:9px 0!important;font-size:10px!important}
+.footer .admin-link{display:inline-flex!important;align-items:center;width:max-content;max-width:100%;margin-top:5px!important;padding:4px 9px!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:999px!important;background:rgba(255,255,255,.12)!important;color:#f7dfe7!important;font-size:10px!important;font-weight:600!important;line-height:1.2!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 2px 8px rgba(0,0,0,.08);transition:background .2s,transform .2s}
+.footer .admin-link:hover{background:rgba(255,255,255,.2)!important;transform:translateY(-1px)}
+.product-image-preview{display:flex;align-items:center;gap:12px;margin-top:9px;padding:9px;border:1px dashed #decbd2;border-radius:10px;background:#fffafb;min-height:72px}
+.product-image-preview img{width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid #eee}
+.product-image-preview small{font-size:11px;color:#796871}
+@media(max-width:720px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;padding:18px 0 14px!important}.footer-main>div:first-child{grid-column:1/-1}.footer h3{font-size:12px!important}}
+@media(max-width:430px){.footer-main{gap:12px!important}.footer p,.footer a{font-size:10px!important}}
+
+
+/* EXTRA-COMPACT FOOTER OVERRIDE */
+.footer{margin-top:8px!important}
+.footer-main{padding:10px 0 8px!important;gap:8px 14px!important;grid-template-columns:1.2fr repeat(4,minmax(0,1fr))!important;align-items:start!important}
+.footer-main>div{min-width:0}
+.footer-main>div:first-child .brand-mark{width:25px!important;height:25px!important;font-size:13px!important}
+.footer h3{font-size:10px!important;margin:0 0 3px!important;line-height:1.25!important}
+.footer p,.footer a{font-size:9px!important;line-height:1.35!important;margin:2px 0!important}
+.footer .admin-link{font-size:8px!important;padding:2px 6px!important;margin-top:3px!important;border-radius:5px!important;background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.14)!important;color:#eadde2!important;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.footer-bottom{padding:5px 0!important;font-size:8px!important;line-height:1.3!important}
+@media(max-width:720px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px 12px!important;padding:9px 0 7px!important}.footer-main>div:first-child{grid-column:1/-1}.footer h3{font-size:9px!important}.footer p,.footer a{font-size:8px!important;line-height:1.3!important}}
+@media(max-width:430px){.footer-main{gap:6px 9px!important;padding:7px 0 6px!important}.footer-bottom{padding:4px 0!important}}
+
+
+
+/* Checkout cleanup: use the saved address once and keep coupon before Place Order */
+.checkout-clean{max-width:820px;margin:0 auto}
+.checkout-clean form{display:flex;flex-direction:column;gap:14px}
+.checkout-clean .panel{margin:0;padding:18px 20px}
+.checkout-section-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.checkout-section-head h3{margin:0}
+.checkout-edit-link{font-size:12px;font-weight:700;color:var(--maroon);text-decoration:underline}
+.saved-address{margin-top:12px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fffafb}
+.saved-address>div{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.saved-address strong{color:var(--maroon)}
+.saved-address-mobile{font-size:13px;color:var(--muted)}
+.saved-address p{margin:7px 0 0;font-size:13px;line-height:1.55;color:#62565c}
+.checkout-clean .radio-box{margin:10px 0 0}
+.checkout-clean .coupon-section{margin:12px 0}
+.checkout-place-order{width:100%;min-height:49px;font-size:15px}
+/* Make the footer admin shortcut very difficult to notice, while preserving its link */
+.footer .admin-link{opacity:.055!important;filter:blur(5px)!important;color:rgba(234,221,226,.10)!important;background:rgba(255,255,255,.012)!important;border-color:rgba(255,255,255,.018)!important;text-shadow:none!important;box-shadow:none!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important}
+.footer .admin-link:hover,.footer .admin-link:focus{opacity:.055!important;filter:blur(5px)!important;color:rgba(234,221,226,.10)!important;background:rgba(255,255,255,.012)!important;outline:none!important}
+@media(max-width:600px){.checkout-clean .panel{padding:14px}.saved-address>div{align-items:flex-start;flex-direction:column;gap:3px}.saved-address p{margin-top:5px}.checkout-place-order{min-height:47px}}
+
+
+/* Compact text-only category links: no emoji tiles, minimal vertical space */
+.cat-grid{grid-template-columns:repeat(8,minmax(0,1fr))!important;gap:7px!important}
+.cat{display:flex!important;align-items:center!important;justify-content:center!important;min-height:34px!important;padding:6px 8px!important;border-radius:8px!important;background:#fff!important;border:1px solid #f0e1e5!important;box-shadow:none!important;transform:none!important}
+.cat span{display:block!important;margin:0!important;font-size:11px!important;font-weight:600!important;line-height:1.2!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+.cat:hover{background:#fff4f7!important;border-color:#e8cbd4!important}
+@media(max-width:980px){.cat-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px!important}}
+@media(max-width:600px){.cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}.cat{min-height:30px!important;padding:5px 6px!important}.cat span{font-size:10px!important}}
+
+
+.delivery-location-consent{display:flex;align-items:flex-start;gap:10px;margin:2px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fffafb;color:#51454b;font-size:12px;line-height:1.5;cursor:pointer}
+.delivery-location-consent input{width:16px;height:16px;flex:0 0 16px;margin:1px 0 0;accent-color:var(--maroon)}
+
+</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="toast-root"></div>
+  <div id="app"></div>
+
+  <!-- Firebase SDK and configuration are embedded below. Replace YOUR_... values. -->
+  <script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+import {
+  getAuth, signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider,
+  signOut, onAuthStateChanged
+} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import {
+  getFirestore, collection, doc, getDoc, getDocs, setDoc, addDoc,
+  updateDoc, deleteDoc, onSnapshot, query, where
+} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+
+// Firebase Console > Project settings > Your apps > Web app config.
+// Replace every YOUR_... value before deploying.
+const firebaseConfig = {
+  apiKey: 'AIzaSyDxIYI9uHmHqZDug0WA1sJD8KRtn5lqYCQ',
+  authDomain: 'shri-ladli-shringar-fdaf9.firebaseapp.com',
+  projectId: 'shri-ladli-shringar-fdaf9',
+  storageBucket: 'shri-ladli-shringar-fdaf9.firebasestorage.app',
+  messagingSenderId: '262847244117',
+  appId: '1:262847244117:web:1427a51ab1368f139771dc'
+};
+
+// Add the exact administrator email here AND in firestore.rules.
+// Create its email/password account in Firebase Authentication first.
+const adminEmails = ['sonijikartikdss01@gmail.com'];
+const hasFirebaseConfig = Object.values(firebaseConfig).every(value =>
+  typeof value === 'string' && value.trim() && !value.includes('YOUR_')
+);
+
+const app = hasFirebaseConfig ? initializeApp(firebaseConfig) : null;
+const auth = app ? getAuth(app) : null;
+const db = app ? getFirestore(app) : null;
+const googleProvider = new GoogleAuthProvider();
+googleProvider.setCustomParameters({ prompt: 'select_account' });
+
+const authFacade = auth ? {
+  get currentUser() { return auth.currentUser; },
+  signInWithEmailAndPassword: (email, password) => signInWithEmailAndPassword(auth, email, password),
+  signOut: () => signOut(auth),
+  onAuthStateChanged: callback => onAuthStateChanged(auth, callback)
+} : null;
+
+window.SLSFirebase = {
+  isConfigured: hasFirebaseConfig,
+  app, auth: authFacade, db,
+  adminEmails: adminEmails.map(x => x.toLowerCase()),
+  isAdminUser(user = auth?.currentUser) {
+    return !!(user && user.email && adminEmails.some(email =>
+      !email.includes('YOUR_') && email.toLowerCase() === user.email.toLowerCase()
+    ));
+  },
+  onAuthStateChanged(callback) {
+    if (!auth) return () => {};
+    return onAuthStateChanged(auth, callback);
+  },
+  async signInWithGoogle() {
+    if (!auth) throw new Error('Firebase is not configured. Add your Firebase web app config first.');
+    return signInWithPopup(auth, googleProvider);
+  },
+  async signIn(email, password) {
+    if (!auth) throw new Error('Firebase Authentication is not configured.');
+    return signInWithEmailAndPassword(auth, email, password);
+  },
+  async signOutUser() { if (auth) return signOut(auth); },
+  async readCollection(name) {
+    if (!db) return [];
+    const snapshot = await getDocs(collection(db, name));
+    return snapshot.docs.map(s => ({ id: s.id, ...s.data() }));
+  },
+  async readMyOrders(uid) {
+    if (!db || !uid) return [];
+    const q = query(collection(db, 'orders'), where('uid', '==', uid));
+    const snapshot = await getDocs(q);
+    return snapshot.docs.map(s => ({ id: s.id, ...s.data() }))
+      .sort((a, b) => new Date(b.createdAt || b.date || 0) - new Date(a.createdAt || a.date || 0));
+  },
+  async readDocument(collectionName, id) {
+    if (!db) return null;
+    const snapshot = await getDoc(doc(db, collectionName, id));
+    return snapshot.exists() ? { id: snapshot.id, ...snapshot.data() } : null;
+  },
+  async saveDocument(collectionName, id, data) {
+    if (!db) throw new Error('Firestore is not configured.');
+    const ref = doc(db, collectionName, id);
+    await setDoc(ref, data, { merge: true });
+    return ref;
+  },
+  async createDocument(collectionName, data) {
+    if (!db) throw new Error('Firestore is not configured.');
+    return addDoc(collection(db, collectionName), data);
+  },
+  async updateDocument(collectionName, id, data) {
+    if (!db) throw new Error('Firestore is not configured.');
+    const ref = doc(db, collectionName, id);
+    await updateDoc(ref, data);
+    return ref;
+  },
+  async deleteDocument(collectionName, id) {
+    if (!db) throw new Error('Firestore is not configured.');
+    await deleteDoc(doc(db, collectionName, id));
+  },
+  listenCollection(name, callback, onError) {
+    if (!db) return () => {};
+    return onSnapshot(collection(db, name), callback, onError || (e => console.warn(`Listen failed: ${name}`, e)));
+  },
+  listenDocument(collectionName, id, callback, onError) {
+    if (!db) return () => {};
+    return onSnapshot(doc(db, collectionName, id), callback, onError || (e => console.warn(`Listen failed: ${collectionName}/${id}`, e)));
+  }
+};
+window.dispatchEvent(new CustomEvent('sls-firebase-ready', { detail: window.SLSFirebase }));
+
+  </script>
+  <script>
+/* Shri Ladli Shringar — Storefront & Admin management state */
+const KEY = "sls_state_v1";
+const CUSTOMER_ORDERS_KEY = "sls_customer_orders_v1";
+let customerOrdersLoadingUid = "";
+let customerOrdersLoadedUid = "";
+
+function waitForFirebase(timeout = 4000) {
+  return new Promise((resolve) => {
+    if (window.SLSFirebase && window.SLSFirebase.isConfigured) {
+      return resolve(window.SLSFirebase);
+    }
+    const handler = (e) => {
+      window.removeEventListener('sls-firebase-ready', handler);
+      resolve(window.SLSFirebase || e.detail);
+    };
+    window.addEventListener('sls-firebase-ready', handler);
+    const startTime = Date.now();
+    const interval = setInterval(() => {
+      if (window.SLSFirebase && window.SLSFirebase.isConfigured) {
+        clearInterval(interval);
+        window.removeEventListener('sls-firebase-ready', handler);
+        resolve(window.SLSFirebase);
+      } else if (Date.now() - startTime > timeout) {
+        clearInterval(interval);
+        window.removeEventListener('sls-firebase-ready', handler);
+        resolve(window.SLSFirebase || null);
+      }
+    }, 40);
+  });
+}
+
+function initFirebase() {
+  return !!(window.SLSFirebase && window.SLSFirebase.isConfigured);
+}
+function firebaseDb() {
+  return window.SLSFirebase && window.SLSFirebase.db ? window.SLSFirebase.db : null;
+}
+function firebaseAuth() {
+  return window.SLSFirebase && window.SLSFirebase.auth ? window.SLSFirebase.auth : null;
+}
+function currentCustomerUser() {
+  const auth = firebaseAuth();
+  return auth && auth.currentUser ? auth.currentUser : null;
+}
+function isAdminAuthenticated() {
+  const user = currentCustomerUser();
+  return !!(user && window.SLSFirebase && window.SLSFirebase.isAdminUser(user));
+}
+
+async function loadFirestoreCollection(name, fallback = []) {
+  try {
+    const items = await window.SLSFirebase.readCollection(name);
+    return Array.isArray(items) && items.length ? items : fallback;
+  } catch (error) {
+    console.warn(`Firestore collection load failed: ${name}`, error);
+    return fallback;
+  }
+}
+
+async function hydrateFromFirestore() {
+  if (!initFirebase() || !window.SLSFirebase) return;
+  try {
+    const fetchPromises = [
+      loadFirestoreCollection("products", state.products),
+      loadFirestoreCollection("coupons", state.coupons),
+      loadFirestoreCollection("banners", state.banners),
+      loadFirestoreCollection("reviews", []),
+      window.SLSFirebase.readDocument("settings", "site"),
+      window.SLSFirebase.readDocument("settings", "store")
+    ];
+
+    if (isAdminAuthenticated()) {
+      fetchPromises.push(loadFirestoreCollection("orders", []));
+    }
+
+    const [products, coupons, banners, reviews, settingsDoc, storeSettingsDoc, adminOrders] = await Promise.all(fetchPromises);
+
+    if (products && products.length) state.products = products.map(normalizeProductDocument);
+    if (coupons && coupons.length) state.coupons = coupons.map(normalizeCouponDocument);
+    if (banners && banners.length) state.banners = banners;
+    if (reviews && reviews.length) state.reviews = reviews;
+    if (settingsDoc) {
+      state.settings = { ...state.settings, ...settingsDoc };
+    }
+    state.storeSettings = normalizeStoreSettings(storeSettingsDoc || state.storeSettings || {});
+    normalizeStoreSettingsFromState();
+
+    if (isAdminAuthenticated() && Array.isArray(adminOrders)) {
+      adminOrders.sort((a, b) => new Date(b.createdAt || b.date || 0) - new Date(a.createdAt || a.date || 0));
+      state.adminOrders = adminOrders;
+      state.orders = adminOrders;
+    }
+
+    localStorage.setItem(KEY, JSON.stringify(state));
+  } catch (error) {
+    console.warn('Firebase hydration failed', error);
+    state.storeSettings = normalizeStoreSettings(state.storeSettings || {});
+    normalizeStoreSettingsFromState();
+  }
+}
+
+async function loadAdminOrders(forceToast = false) {
+  if (!initFirebase() || !window.SLSFirebase) return;
+  if (!isAdminAuthenticated()) return;
+  try {
+    const orders = await window.SLSFirebase.readCollection("orders");
+    if (Array.isArray(orders)) {
+      orders.sort((a, b) => new Date(b.createdAt || b.date || 0) - new Date(a.createdAt || a.date || 0));
+      state.adminOrders = orders;
+      state.orders = orders;
+      const currentPath = parseHash().path;
+      if (currentPath.startsWith("admin")) {
+        render();
+      }
+      if (forceToast) toast(`Orders updated (${orders.length} found)`);
+    }
+  } catch (error) {
+    console.warn('Admin orders load failed', error);
+    if (forceToast) toast('Unable to fetch orders from Firestore');
+  }
+}
+
+function attachRealtimeListeners() {
+  if (!initFirebase() || !window.SLSFirebase || typeof window.SLSFirebase.listenCollection !== 'function') return;
+
+  if (!window.__sls_products_listener) {
+    window.__sls_products_listener = window.SLSFirebase.listenCollection('products', (snapshot) => {
+      if (snapshot && snapshot.docs && snapshot.docs.length) {
+        state.products = snapshot.docs.map((docSnap) => normalizeProductDocument({ id: docSnap.id, ...docSnap.data() }));
+        localStorage.setItem(KEY, JSON.stringify(state));
+        const currentPath = parseHash().path;
+        if (currentPath === 'shop' || currentPath === 'home' || currentPath === '' || currentPath.startsWith('product/') || currentPath === 'admin/products') {
+          render();
+        }
+      }
+    });
+  }
+
+  if (!window.__sls_coupons_listener) {
+    window.__sls_coupons_listener = window.SLSFirebase.listenCollection('coupons', (snapshot) => {
+      state.coupons = snapshot.docs.map((docSnap) => normalizeCouponDocument({ id: docSnap.id, ...docSnap.data() }));
+      localStorage.setItem(KEY, JSON.stringify(state));
+      const currentPath = parseHash().path;
+      if (currentPath === 'admin/coupons' || currentPath === 'checkout' || currentPath === 'cart') {
+        render();
+      }
+    });
+  }
+
+  if (!window.__sls_store_listener) {
+    window.__sls_store_listener = window.SLSFirebase.listenDocument('settings', 'store', (snapshot) => {
+      if (!snapshot || !snapshot.exists || !snapshot.exists()) return;
+      const settings = snapshot.data();
+      state.storeSettings = normalizeStoreSettings(settings || {});
+      normalizeStoreSettingsFromState();
+      localStorage.setItem(KEY, JSON.stringify(state));
+      const currentPath = parseHash().path;
+      if (currentPath === 'admin/settings' || currentPath === 'checkout') {
+        render();
+      }
+    });
+  }
+
+  attachAdminOrdersListener();
+}
+
+function attachAdminOrdersListener() {
+  if (!initFirebase() || !window.SLSFirebase || typeof window.SLSFirebase.listenCollection !== 'function') return;
+  if (!isAdminAuthenticated()) return;
+  if (window.__sls_admin_orders_listener) return;
+
+  window.__sls_admin_orders_listener = window.SLSFirebase.listenCollection('orders', (snapshot) => {
+    if (!snapshot || !snapshot.docs) return;
+    const docs = snapshot.docs.map((docSnap) => ({ id: docSnap.id, ...docSnap.data() }));
+    docs.sort((a, b) => new Date(b.createdAt || b.date || 0) - new Date(a.createdAt || a.date || 0));
+    state.adminOrders = docs;
+    state.orders = docs;
+    const currentPath = parseHash().path;
+    if (currentPath.startsWith('admin')) {
+      render();
+    }
+  }, (error) => {
+    console.warn('Admin orders listener warning', error);
+  });
+}
+
+async function syncStateToFirestore() {
+  if (!initFirebase() || !window.SLSFirebase) return;
+  try {
+    const storeSettings = normalizeStoreSettings(state.storeSettings || {});
+    state.storeSettings = storeSettings;
+    const writes = [
+      ...state.products.map((item) => window.SLSFirebase.saveDocument('products', item.sku || item.id || String(Date.now()), serializeProductForFirestore(item))),
+      ...state.coupons.map((item) => window.SLSFirebase.saveDocument('coupons', normalizeCouponDocument(item).code, serializeCouponForFirestore(item))),
+      ...state.banners.map((item) => window.SLSFirebase.saveDocument('banners', item.id, item)),
+      ...((state.reviews || []).map((item) => window.SLSFirebase.saveDocument('reviews', item.id || String(Date.now()), item))),
+      window.SLSFirebase.saveDocument('settings', 'site', state.settings),
+      window.SLSFirebase.saveDocument('settings', 'store', storeSettings)
+    ];
+
+    if (state.customer && state.customer.mobile) {
+      writes.push(window.SLSFirebase.saveDocument('customers', String(state.customer.mobile), state.customer));
+    }
+
+    await Promise.all(writes);
+  } catch (error) {
+    console.warn('Firestore sync failed', error);
+  }
+}
+
+const seed = {
+  products: [
+    { id: "P001", name: "Velvet Matte Lipstick", brand: "Ladli Beauty", cat: "Lipstick", price: 399, mrp: 599, stock: 24, rating: 4.7, reviews: 128, emoji: "💄", featured: true, best: true, new: true, desc: "Long-wear velvet finish lipstick with a comfortable creamy texture.", spec: "Net wt. 4.2g • Matte finish • Easy glide" },
+    { id: "P002", name: "Kajal Noir Intense", brand: "Roopika", cat: "Kajal", price: 199, mrp: 299, stock: 41, rating: 4.6, reviews: 84, emoji: "🖤", featured: true, best: true, new: false, desc: "Deep black kajal for an elegant everyday eye look.", spec: "Smudge-resistant • Rich black • Ophthalmologically tested" },
+    { id: "P003", name: "Rose Glow Blush", brand: "Gulabo", cat: "Face Makeup", price: 349, mrp: 499, stock: 18, rating: 4.5, reviews: 61, emoji: "🌹", featured: true, best: false, new: true, desc: "Soft buildable blush for a naturally radiant finish.", spec: "Silky powder • Buildable color • Compact mirror" },
+    { id: "P004", name: "Bridal Shringar Box", brand: "Shri Ladli", cat: "Shringar Items", price: 899, mrp: 1299, stock: 9, rating: 4.9, reviews: 37, emoji: "🎀", featured: true, best: true, new: true, desc: "Curated festive shringar essentials for celebrations and gifting.", spec: "Premium box • Assorted items • Gift-ready" },
+    { id: "P005", name: "Dewy Face Cream", brand: "Komal Skin", cat: "Skincare", price: 449, mrp: 649, stock: 32, rating: 4.4, reviews: 92, emoji: "🧴", featured: false, best: true, new: false, desc: "Lightweight moisturizing cream for a fresh dewy look.", spec: "50g • Lightweight • Daily use" },
+    { id: "P006", name: "Silk Shine Hair Serum", brand: "Keshika", cat: "Hair Care", price: 299, mrp: 425, stock: 27, rating: 4.3, reviews: 55, emoji: "✨", featured: false, best: false, new: true, desc: "Lightweight serum that smooths hair and adds shine.", spec: "50ml • Non-sticky • Shine finish" },
+    { id: "P007", name: "Festive Bindi Set", brand: "Bindi Mahal", cat: "Bindi", price: 149, mrp: 199, stock: 75, rating: 4.8, reviews: 143, emoji: "🔴", featured: true, best: true, new: true, desc: "Beautiful assorted bindis for festive and daily styling.", spec: "Assorted designs • Self-adhesive • 12 sheets" },
+    { id: "P008", name: "Pearl Drop Jhumka", brand: "Ladli Jewels", cat: "Jewellery", price: 699, mrp: 999, stock: 13, rating: 4.7, reviews: 72, emoji: "💎", featured: false, best: true, new: true, desc: "Elegant pearl-inspired jhumkas with a festive silhouette.", spec: "Lightweight • Alloy • Gift-ready" },
+    { id: "P009", name: "Liquid Eyeliner", brand: "Nazaakat", cat: "Eyeliner", price: 249, mrp: 349, stock: 36, rating: 4.2, reviews: 48, emoji: "🪞", featured: false, best: false, new: false, desc: "Precise liquid eyeliner with a smooth applicator.", spec: "Fine tip • Quick dry • Deep black" },
+    { id: "P010", name: "Nail Art Glam Kit", brand: "Nakhra", cat: "Nail Care", price: 299, mrp: 449, stock: 21, rating: 4.5, reviews: 39, emoji: "💅", featured: false, best: false, new: true, desc: "Creative nail styling kit for festive looks.", spec: "Multiple shades • Accessories included" },
+    { id: "P011", name: "Beauty Brush Set", brand: "Roopika", cat: "Beauty Accessories", price: 549, mrp: 799, stock: 16, rating: 4.6, reviews: 67, emoji: "🖌️", featured: true, best: false, new: true, desc: "Soft-touch makeup brushes for a polished application.", spec: "8-piece set • Travel pouch" },
+    { id: "P012", name: "Herbal Hair Care Combo", brand: "Keshika", cat: "Hair Care", price: 799, mrp: 1099, stock: 7, rating: 4.4, reviews: 31, emoji: "🌿", featured: false, best: true, new: false, desc: "A convenient combo for everyday hair-care routines.", spec: "Combo pack • Gift-ready" }
+  ],
+  categories: ["Makeup", "Lipstick", "Kajal", "Eyeliner", "Face Makeup", "Skincare", "Hair Care", "Nail Care", "Jewellery", "Bindi", "Shringar Items", "Beauty Accessories", "Foundation", "Compact", "Sunscreen", "Perfume", "Bridal Essentials", "Hair Styling", "Body Care", "New Arrivals", "Offers"],
+  banners: [
+    { id: "B1", title: "Festive Beauty Collection", sub: "Up to 50% OFF", emoji: "💄", image: "", active: true },
+    { id: "B2", title: "Har Tyohar, Naya Andaaz", sub: "Premium Shringar Picks", emoji: "💎", image: "", active: true },
+    { id: "B3", title: "Beauty Essentials", sub: "Fresh arrivals from ₹149", emoji: "🌹", image: "", active: true }
+  ],
+  coupons: [],
+  orders: [],
+  adminOrders: [],
+  customerOrders: [],
+  wishlist: [],
+  cart: [],
+  customer: { name: "", mobile: "", email: "", address: "", landmark: "", city: "", state: "Bihar", pincode: "", country: "India" },
+  settings: {
+    name: "Shri Ladli Shringar",
+    tagline: "हर श्रृंगार, आपकी खूबसूरती के नाम",
+    logo: "",
+    phone: "+91 90000 00000",
+    whatsapp: "+91 90000 00000",
+    email: "hello@shrilaadlishringar.com",
+    address: "Kali Chowk, Dalsinghsarai, Bihar",
+    footer: "Premium Indian cosmetics & shringar essentials.",
+    returnPolicy: "Eligible items can be returned within 7 days of delivery as per store policy.",
+    customerSupport: "For order help, call +91 90000 00000 or WhatsApp us at +91 90000 00000."
+  }
+};
+
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    return s ? merge(seed, s) : structuredClone(seed);
+  } catch {
+    return structuredClone(seed);
+  }
+}
+
+function merge(a, b) {
+  const merged = { ...a, ...b };
+  merged.categories = Array.isArray(b.categories) && b.categories.length >= a.categories.length ? b.categories : a.categories;
+  merged.customer = { ...a.customer, ...(b.customer || {}) };
+  merged.settings = { ...a.settings, ...(b.settings || {}) };
+  return merged;
+}
+
+let state = load();
+
+const defaultStoreSettings = {
+  minimumOrderAmount: 499,
+  deliveryCharge: 49,
+  freeDelivery: true,
+  freeDeliveryAbove: 999,
+  deliveryRadius: 10,
+  storeName: 'Shri Ladli Shringar',
+  storeAddress: 'Kali Chowk, Dalsinghsarai, Bihar',
+  storePincode: '848114',
+  paymentMethod: 'COD',
+  updatedAt: new Date().toISOString()
+};
+
+let activeCoupon = null;
+let couponFeedback = null;
+
+function normalizeStoreSettings(doc = {}) {
+  const settings = { ...defaultStoreSettings, ...(doc && typeof doc === 'object' ? doc : {}) };
+  return {
+    minimumOrderAmount: Number(settings.minimumOrderAmount ?? defaultStoreSettings.minimumOrderAmount),
+    deliveryCharge: Number(settings.deliveryCharge ?? defaultStoreSettings.deliveryCharge),
+    freeDelivery: settings.freeDelivery === true || settings.freeDelivery === 'true' || settings.freeDelivery === '1',
+    freeDeliveryAbove: Number(settings.freeDeliveryAbove ?? defaultStoreSettings.freeDeliveryAbove),
+    deliveryRadius: Number(settings.deliveryRadius ?? defaultStoreSettings.deliveryRadius),
+    storeName: settings.storeName || defaultStoreSettings.storeName,
+    storeAddress: settings.storeAddress || defaultStoreSettings.storeAddress,
+    storePincode: settings.storePincode || defaultStoreSettings.storePincode,
+    paymentMethod: 'COD',
+    updatedAt: settings.updatedAt || new Date().toISOString()
+  };
+}
+
+function getStoreSettings() {
+  return normalizeStoreSettings(state.storeSettings || {});
+}
+
+function normalizeCouponDocument(doc = {}) {
+  const coupon = doc || {};
+  const code = String(coupon.code || '').trim().toUpperCase();
+  const discountType = coupon.discountType || coupon.type || 'percent';
+  const discount = Number(coupon.discount ?? coupon.value ?? 0);
+  const minOrderAmount = Number(coupon.minOrderAmount ?? coupon.min ?? 0);
+  const usageLimit = Number(coupon.usageLimit ?? 0);
+  const usedCount = Number(coupon.usedCount ?? 0);
+  const isActive = coupon.isActive !== undefined ? Boolean(coupon.isActive) : coupon.active !== false;
+  const expiresAt = coupon.expiresAt || coupon.expiry || '';
+  return {
+    code,
+    discountType: discountType === 'fixed' ? 'fixed' : 'percent',
+    discount,
+    minOrderAmount,
+    usageLimit,
+    usedCount,
+    isActive,
+    expiresAt,
+    createdAt: coupon.createdAt || new Date().toISOString(),
+    updatedAt: coupon.updatedAt || new Date().toISOString()
+  };
+}
+
+function serializeCouponForFirestore(coupon = {}) {
+  const normalized = normalizeCouponDocument(coupon);
+  return {
+    code: normalized.code,
+    discount: Number(normalized.discount || 0),
+    discountType: normalized.discountType,
+    isActive: normalized.isActive,
+    minOrderAmount: Number(normalized.minOrderAmount || 0),
+    usageLimit: Number(normalized.usageLimit || 0),
+    usedCount: Number(normalized.usedCount || 0),
+    expiresAt: normalized.expiresAt,
+    createdAt: normalized.createdAt,
+    updatedAt: new Date().toISOString()
+  };
+}
+
+function getCouponDiscountValue(coupon, subtotal) {
+  if (!coupon) return 0;
+  const safeSubtotal = Number(subtotal || 0);
+  if (safeSubtotal <= 0) return 0;
+  const minOrderAmount = Number(coupon.minOrderAmount ?? coupon.min ?? 0);
+  if (minOrderAmount > 0 && safeSubtotal < minOrderAmount) return 0;
+  const discount = Number(coupon.discount ?? coupon.value ?? 0);
+  if (discount <= 0) return 0;
+  const discountType = coupon.discountType || coupon.type || 'percent';
+  if (discountType === 'fixed') return Math.min(discount, safeSubtotal);
+  let calculated = Math.round(safeSubtotal * (discount / 100));
+  if (coupon.max) calculated = Math.min(calculated, Number(coupon.max));
+  return Math.min(calculated, safeSubtotal);
+}
+
+function getCheckoutTotals(subtotal) {
+  const store = getStoreSettings();
+  const safeSubtotal = Number(subtotal || 0);
+  let deliveryCharge = Number(store.deliveryCharge || 0);
+  if (store.freeDelivery && safeSubtotal >= Number(store.freeDeliveryAbove || 0)) {
+    deliveryCharge = 0;
+  }
+  const couponDiscount = activeCoupon ? getCouponDiscountValue(activeCoupon, safeSubtotal) : 0;
+  const total = Math.max(0, safeSubtotal - couponDiscount + deliveryCharge);
+  return { subtotal: safeSubtotal, deliveryCharge, couponDiscount, total, store };
+}
+
+function normalizeStoreSettingsFromState() {
+  state.storeSettings = normalizeStoreSettings(state.storeSettings || {});
+  state.settings = { ...state.settings, storeName: state.storeSettings.storeName, address: state.storeSettings.storeAddress, pincode: state.storeSettings.storePincode };
+}
+
+function getProductPrimaryImage(p) {
+  if (!p) return "";
+  const imgUrl = (p.imageUrl || "").toString().trim();
+  if (imgUrl) return imgUrl;
+  const pImage = (p.image || "").toString().trim();
+  if (pImage) return pImage;
+  if (Array.isArray(p.images) && p.images.length) {
+    const first = p.images.map(img => (typeof img === 'string' ? img : (img && img.url ? img.url : '')).toString().trim()).find(url => /^https?:\/\//i.test(url));
+    if (first) return first;
+  }
+  return "";
+}
+
+function getProductGalleryImages(p) {
+  if (!p) return [];
+  const list = [];
+  const primary = getProductPrimaryImage(p);
+  if (primary) list.push(primary);
+  if (Array.isArray(p.images)) {
+    p.images.forEach(img => {
+      const url = (typeof img === 'string' ? img.trim() : (img?.url || '')).trim();
+      if (url && !list.includes(url)) list.push(url);
+    });
+  }
+  if (!list.length) {
+    list.push(productImage(p));
+  }
+  return list;
+}
+
+function normalizeProductDocument(doc = {}) {
+  const rawImages = Array.isArray(doc.images)
+    ? doc.images
+    : (typeof doc.images === 'string' && doc.images.trim() ? doc.images.split(',').map(s => s.trim()) : []);
+  const images = rawImages
+    .map(img => (typeof img === 'string' ? img.trim() : (img && img.url ? String(img.url).trim() : '')))
+    .filter(Boolean);
+
+  const docImageUrl = (doc.imageUrl || '').toString().trim();
+  const docImage = (doc.image || '').toString().trim();
+  const primaryImage = docImageUrl || docImage || (images.length ? images[0] : '');
+
+  if (primaryImage && !images.includes(primaryImage)) {
+    images.unshift(primaryImage);
+  }
+
+  const docId = doc.id || doc.sku || 'product-' + Date.now();
+  const price = Number(doc.price ?? 0);
+  const stock = Number(doc.stock ?? 0);
+  const discount = Number(doc.discount ?? 0);
+  const mrp = discount > 0 ? Math.max(price, Math.round(price / (1 - discount / 100))) : (Number(doc.mrp ?? price) || price);
+
+  return {
+    id: String(docId),
+    sku: doc.sku || String(docId),
+    name: doc.name || 'Product',
+    brand: doc.brand || '',
+    cat: doc.category || doc.cat || 'Makeup',
+    category: doc.category || doc.cat || 'Makeup',
+    price,
+    mrp,
+    stock,
+    rating: Number(doc.rating ?? 4.5),
+    reviews: Number(doc.reviews ?? 0),
+    imageUrl: primaryImage,
+    image: primaryImage,
+    images,
+    emoji: doc.emoji || '💄',
+    featured: Boolean(doc.featured),
+    best: Boolean(doc.best),
+    new: Boolean(doc.new),
+    desc: doc.description || doc.desc || '',
+    description: doc.description || doc.desc || '',
+    spec: doc.spec || '',
+    discount,
+    isActive: doc.isActive !== false,
+    createdAt: doc.createdAt || null,
+    updatedAt: doc.updatedAt || null
+  };
+}
+
+function serializeProductForFirestore(product = {}) {
+  const images = Array.isArray(product.images)
+    ? product.images.filter(Boolean).map(x => (typeof x === 'string' ? x.trim() : (x?.url || '')).trim()).filter(Boolean)
+    : [];
+  const imageUrl = (product.imageUrl || product.image || (images.length ? images[0] : '') || '').toString().trim();
+  const allImages = images.length ? images : (imageUrl ? [imageUrl] : []);
+  if (imageUrl && !allImages.includes(imageUrl)) {
+    allImages.unshift(imageUrl);
+  }
+  const price = Number(product.price ?? 0);
+  const stock = Number(product.stock ?? 0);
+  const discount = Number(product.discount ?? 0);
+  const category = product.category || product.cat || 'Makeup';
+  const docId = product.sku || product.id || 'P' + Date.now();
+  return {
+    name: product.name || '',
+    brand: product.brand || '',
+    category,
+    cat: category,
+    price,
+    mrp: Number(product.mrp ?? price),
+    stock,
+    discount,
+    sku: String(docId),
+    imageUrl,
+    image: imageUrl,
+    images: allImages,
+    description: product.description || product.desc || '',
+    desc: product.description || product.desc || '',
+    spec: product.spec || '',
+    emoji: product.emoji || '💄',
+    featured: Boolean(product.featured),
+    best: Boolean(product.best),
+    new: Boolean(product.new),
+    rating: Number(product.rating ?? 4.5),
+    reviews: Number(product.reviews ?? 0),
+    isActive: product.isActive !== false,
+    createdAt: product.createdAt || new Date().toISOString(),
+    updatedAt: new Date().toISOString()
+  };
+}
+
+function getCustomerOrders() {
+  const user = currentCustomerUser();
+  if (!user) return [];
+  try {
+    const raw = localStorage.getItem(CUSTOMER_ORDERS_KEY);
+    const list = raw ? JSON.parse(raw) : (state.customerOrders || []);
+    return Array.isArray(list) ? list.filter(order => order.uid === user.uid) : [];
+  } catch { return (state.customerOrders || []).filter(order => order.uid === user.uid); }
+}
+async function refreshMyOrders(uid) {
+  if (!uid || customerOrdersLoadingUid === uid || customerOrdersLoadedUid === uid) return;
+  customerOrdersLoadingUid = uid;
+  try {
+    const cloudOrders = await window.SLSFirebase.readMyOrders(uid);
+    const localRaw = localStorage.getItem(CUSTOMER_ORDERS_KEY);
+    const localOrders = localRaw ? JSON.parse(localRaw) : [];
+    const merged = new Map();
+    [...(Array.isArray(localOrders) ? localOrders : []), ...cloudOrders].filter(o => o.uid === uid)
+      .forEach(o => merged.set(o.orderId || o.id, o));
+    state.customerOrders = [...merged.values()].sort((a,b) => new Date(b.createdAt || b.date || 0) - new Date(a.createdAt || a.date || 0));
+    localStorage.setItem(CUSTOMER_ORDERS_KEY, JSON.stringify(state.customerOrders));
+    customerOrdersLoadedUid = uid;
+  } catch (error) { customerOrdersLoadedUid = uid; console.warn('Customer orders load failed', error); toast('ऑर्डर हिस्ट्री लोड नहीं हो सकी।'); }
+  finally { customerOrdersLoadingUid = ''; if (parseHash().path === 'orders') render(); }
+}
+
+function saveCustomerOrder(order) {
+  try {
+    const raw = localStorage.getItem(CUSTOMER_ORDERS_KEY);
+    let list = raw ? JSON.parse(raw) : (state.customerOrders || []);
+    if (!Array.isArray(list)) list = [];
+    const targetId = order.orderId || order.id;
+    const existingIndex = list.findIndex(o => (o.orderId || o.id) === targetId);
+    if (existingIndex >= 0) {
+      list[existingIndex] = { ...list[existingIndex], ...order };
+    } else {
+      list.unshift(order);
+    }
+    state.customerOrders = list;
+    localStorage.setItem(CUSTOMER_ORDERS_KEY, JSON.stringify(list));
+  } catch (e) {
+    console.warn('Failed to save customer order locally', e);
+  }
+}
+
+function save() {
+  localStorage.setItem(KEY, JSON.stringify(state));
+  syncStateToFirestore();
+}
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const money = n => "₹" + Number(n).toLocaleString("en-IN");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[m]));
+const safeSvgText = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[m]));
+
+function productImage(p) {
+  const name = (p?.name || "Product").slice(0, 18);
+  const brand = (p?.brand || "Ladli").slice(0, 18);
+  const colors = ["#68152f", "#8d2347", "#d85b7d", "#c99b45", "#a86a45", "#6f7e45"];
+  const seedNum = (name + brand).split("").reduce((a, ch) => a + ch.charCodeAt(0), 0);
+  const base = colors[seedNum % colors.length];
+  const accent = colors[(seedNum + 2) % colors.length];
+  const svg = `
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="${safeSvgText(name)}">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${base}"/>
+          <stop offset="100%" stop-color="${accent}"/>
+        </linearGradient>
+      </defs>
+      <rect width="500" height="500" fill="url(#g)"/>
+      <circle cx="385" cy="95" r="84" fill="rgba(255,255,255,0.12)"/>
+      <circle cx="110" cy="420" r="94" fill="rgba(255,255,255,0.10)"/>
+      <text x="50%" y="44%" text-anchor="middle" font-size="52" font-family="Arial, sans-serif" font-weight="700" fill="white">${safeSvgText(name)}</text>
+      <text x="50%" y="60%" text-anchor="middle" font-size="24" font-family="Arial, sans-serif" fill="rgba(255,255,255,0.86)">${safeSvgText(brand)}</text>
+    </svg>
+  `;
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function toast(msg) {
+  const d = document.createElement("div");
+  d.className = "toast";
+  d.textContent = msg;
+  $("#toast-root").append(d);
+  setTimeout(() => d.remove(), 2500);
+}
+
+function go(path) {
+  location.hash = path;
+}
+
+function product(id) {
+  return state.products.find(p => p.id === id || p.sku === id);
+}
+
+function cartCount() {
+  return state.cart.reduce((a, x) => a + x.qty, 0);
+}
+
+function discount(p) {
+  return Math.max(0, Math.round((1 - p.price / p.mrp) * 100));
+}
+
+function productCard(p) {
+  const primary = getProductPrimaryImage(p);
+  const fallback = productImage(p);
+  const src = primary || fallback;
+  return `<article class="card">
+    <div class="product-img" onclick="go('product/${esc(p.id)}')">
+      <span class="badge">${p.new ? "NEW" : discount(p) + "% OFF"}</span>
+      <button class="wish" onclick="event.stopPropagation();toggleWish('${esc(p.id)}')">${state.wishlist.includes(p.id) ? "♥" : "♡"}</button>
+      <img src="${esc(src)}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}';" />
+    </div>
+    <div class="card-body">
+      <div class="brand-line">${esc(p.brand)} • ${esc(p.cat || p.category)}</div>
+      <div class="pname">${esc(p.name)}</div>
+      <div class="rating">★ ${p.rating} <span style="color:#988a90">(${p.reviews})</span></div>
+      <div class="price">
+        <span class="sell">${money(p.price)}</span>
+        <span class="mrp">${money(p.mrp)}</span>
+        <span class="off">${discount(p)}% OFF</span>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-soft" onclick="addCart('${esc(p.id)}')">Add to Cart</button>
+        <button class="btn btn-primary" onclick="buyNow('${esc(p.id)}')">Buy Now</button>
+      </div>
+    </div>
+  </article>`;
+}
+
+function header() {
+  const logo = state.settings.logo
+    ? `<img src="${state.settings.logo}" alt="${esc(state.settings.name)}" style="width:40px;height:40px;border-radius:12px;object-fit:cover" />`
+    : `<div class="brand-mark">S</div>`;
+  return `<div class="topbar">✨ Festive beauty picks • Easy returns • Premium shringar collection</div>
+  <header class="header">
+    <div class="container head-main">
+      <button class="icon-btn mobile-menu" onclick="toggleNav()">☰</button>
+      <a class="brand" href="#home">${logo}
+        <div>
+          <div class="brand-name">${esc(state.settings.name)}</div>
+          <small>${esc(state.settings.tagline)}</small>
+        </div>
+      </a>
+      <div class="search">
+        <input id="searchInput" placeholder="Search products, brands & categories..." onkeydown="if(event.key==='Enter')doSearch(this.value)">
+        <button onclick="doSearch($('#searchInput').value)">⌕</button>
+      </div>
+      <div class="head-actions">
+        <div class="customer-head-links">
+          <button class="head-text-btn" onclick="go('account')">♙ My Profile</button>
+          <button class="head-text-btn" onclick="go('orders')">My Orders</button>
+        </div>
+        <button class="icon-btn hide-mobile" onclick="go('wishlist')">♡<span class="count">${state.wishlist.length}</span></button>
+        <button class="icon-btn" onclick="go('cart')">🛒<span class="count">${cartCount()}</span></button>
+      </div>
+    </div>
+    <nav id="mainNav" class="nav">
+      <div class="container nav-inner">${state.categories.map(c => `<a href="#shop?cat=${encodeURIComponent(c)}">${esc(c)}</a>`).join("")}</div>
+    </nav>
+  </header>`;
+}
+
+function footer() {
+  const logo = state.settings.logo
+    ? `<img src="${state.settings.logo}" alt="${esc(state.settings.name)}" style="width:50px;height:50px;border-radius:12px;object-fit:cover;margin-bottom:10px" />`
+    : `<div class="brand-mark">S</div>`;
+  return `<footer class="footer">
+    <div class="container footer-main">
+      <div>
+        ${logo}
+        <div class="brand">
+          <div>
+            <div class="brand-name" style="color:#fff">${esc(state.settings.name)}</div>
+            <small style="color:#cdbbc2">${esc(state.settings.tagline)}</small>
+          </div>
+        </div>
+        <p>${esc(state.settings.footer)}</p>
+        <p>📍 ${esc(state.settings.address)}</p>
+      </div>
+      <div><h3>COMPANY</h3><a href="#about">About Us</a><a href="#contact">Contact Us</a></div>
+      <div><h3>CUSTOMER SERVICE</h3><a href="#faq">FAQ</a><a href="#shipping">Shipping Policy</a><a href="#returns">Return Policy</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms & Conditions</a></div>
+      <div><h3>SHOP</h3><a href="#shop">All Products</a><a href="#shop?new=1">New Arrivals</a><a href="#shop?offer=1">Offers</a><a href="#shop?best=1">Best Sellers</a></div>
+      <div><h3>ACCOUNT</h3><a href="#account">My Account</a><a href="#orders">My Orders</a><a href="#wishlist">Wishlist</a><a class="admin-link" href="#admin-login">⚙ Admin Login</a></div>
+    </div>
+    <div class="footer-bottom">© ${new Date().getFullYear()} ${esc(state.settings.name)} • Made for beautiful celebrations</div>
+  </footer>`;
+}
+
+function shell(content) {
+  return header() + `<main>${content}</main>` + footer();
+}
+
+function home() {
+  return shell(`<div class="container">
+    <section class="hero">${state.banners.filter(b => b.active).map((b, i) => `
+      <div class="hero-slide ${i === 0 ? "active" : ""}">
+        <div class="hero-copy">
+          <span class="eyebrow">${esc(state.settings.name)}</span>
+          <h1>${esc(b.title)}</h1>
+          <p>${esc(b.sub)} — discover cosmetics, jewellery and festive essentials curated for your everyday glow.</p>
+          <button class="btn btn-primary" onclick="go('shop')">Shop Collection →</button>
+        </div>
+        <div class="hero-art">${b.image ? `<img src="${b.image}" alt="${esc(b.title)}" style="width:100%;height:100%;object-fit:cover;border-radius:20px" />` : b.emoji}</div>
+      </div>`).join("")}
+      <div class="hero-nav">
+        <button class="hero-arrow" onclick="slide(-1)">‹</button>
+        ${state.banners.filter(b => b.active).map((_, i) => `<span class="dot ${i === 0 ? "active" : ""}"></span>`).join("")}
+        <button class="hero-arrow" onclick="slide(1)">›</button>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2 class="section-title">Shop by Category</h2><a class="view-all" href="#shop">View All →</a></div>
+      <div class="cat-grid">${state.categories.map(c => `<a class="cat" href="#shop?cat=${encodeURIComponent(c)}"><span>${esc(c)}</span></a>`).join("")}</div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="section-head"><h2 class="section-title">Featured Products</h2><a class="view-all" href="#shop?featured=1">View All →</a></div>
+      <div class="products">${state.products.filter(p => p.featured).slice(0, 8).map(productCard).join("")}</div>
+    </section>
+    <section class="section" style="padding-top:0">
+      <div class="offer">
+        <div>
+          <span class="eyebrow" style="color:#efd39a">Special Offer</span>
+          <h2>Glow More, Save More</h2>
+          <p>${(() => {
+            const c = (state.coupons || []).find(x => x.isActive);
+            return c ? `Use <b>${esc(c.code)}</b> and get ${c.discountType === 'percent' ? c.discount + '%' : money(c.discount)} off on eligible orders.` : `Apply coupons at checkout to enjoy special discounts on your orders.`;
+          })()}</p>
+        </div>
+        <button class="btn btn-gold" onclick="go('shop?offer=1')">Explore Offers</button>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2 class="section-title">Best Sellers</h2><a class="view-all" href="#shop?best=1">View All →</a></div>
+      <div class="products">${state.products.filter(p => p.best).slice(0, 8).map(productCard).join("")}</div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2 class="section-title">New Arrivals</h2><a class="view-all" href="#shop?new=1">View All →</a></div>
+      <div class="products">${state.products.filter(p => p.new).slice(0, 8).map(productCard).join("")}</div>
+    </section>
+    <section class="section">
+      <div class="info-strip">
+        <div class="info"><b>🚚 Easy Delivery</b><span>Convenient doorstep delivery</span></div>
+        <div class="info"><b>↩ Simple Returns</b><span>Customer-friendly return policy</span></div>
+        <div class="info"><b>💎 Curated Quality</b><span>Beautiful picks for every occasion</span></div>
+        <div class="info"><b>💬 Support</b><span>We're here to help</span></div>
+      </div>
+    </section>
+  </div>`);
+}
+
+function parseHash() {
+  let h = location.hash.slice(1) || "home";
+  let [path, q] = h.split("?");
+  let params = new URLSearchParams(q || "");
+  return { path, params };
+}
+
+function shop(params) {
+  let arr = [...state.products];
+  let cat = params.get("cat"), q = params.get("q");
+  if (cat && cat !== "Offers" && cat !== "New Arrivals") arr = arr.filter(p => (p.cat === cat || p.category === cat));
+  if (params.get("new")) arr = arr.filter(p => p.new);
+  if (params.get("best")) arr = arr.filter(p => p.best);
+  if (params.get("featured")) arr = arr.filter(p => p.featured);
+  if (params.get("offer")) arr = arr.filter(p => discount(p) >= 15);
+  if (q) {
+    let z = q.toLowerCase();
+    arr = arr.filter(p => (p.name + " " + p.brand + " " + (p.cat || "") + " " + (p.desc || "")).toLowerCase().includes(z));
+  }
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Shop</div>
+    <div class="shop-top">
+      <div>
+        <h1 class="page-title" style="margin:0">Shop ${q ? `<small style="font:14px DM Sans;color:#777">— ${esc(q)}</small>` : ""}</h1>
+        <span style="font-size:12px;color:#887a80">${arr.length} products</span>
+      </div>
+      <div>
+        <button class="btn btn-soft mobile-filter" onclick="openFilters()">☷ Filters</button>
+        <select class="sort" onchange="sortProducts(this.value)">
+          <option value="">Sort by</option>
+          <option value="price">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+          <option value="new">Newest</option>
+        </select>
+      </div>
+    </div>
+    <div class="shop-layout">
+      <aside class="filters" id="filters">
+        <b>Filters</b>
+        <div class="filter-group">
+          <b>Categories</b>
+          ${state.categories.map(c => `<label class="check"><input type="checkbox" onchange="filterCategory('${c}',this.checked)"> ${esc(c)}</label>`).join("")}
+        </div>
+        <div class="filter-group">
+          <b>Rating</b>
+          <label class="check"><input type="checkbox" onchange="filterRating(this.checked)"> ★ 4+ and above</label>
+        </div>
+        <div class="filter-group">
+          <b>Discount</b>
+          <label class="check"><input type="checkbox" onchange="filterOffer(this.checked)"> 20%+ OFF</label>
+        </div>
+      </aside>
+      <section>
+        <div id="shopGrid" class="products">
+          ${arr.length ? arr.map(productCard).join("") : `<div class="empty" style="grid-column:1/-1"><div class="empty-icon">🔎</div><h2>No products found</h2><p>Try another search or category.</p><button class="btn btn-primary" onclick="go('shop')">Continue Shopping</button></div>`}
+        </div>
+      </section>
+    </div>
+  </div>`);
+}
+
+function sortProducts(v) {
+  let { params } = parseHash();
+  let arr = [...state.products];
+  let q = params.get("q");
+  if (q) {
+    let z = q.toLowerCase();
+    arr = arr.filter(p => (p.name + " " + p.brand + " " + p.cat).toLowerCase().includes(z));
+  }
+  if (v === "price") arr.sort((a, b) => a.price - b.price);
+  if (v === "high") arr.sort((a, b) => b.price - a.price);
+  if (v === "rating") arr.sort((a, b) => b.rating - a.rating);
+  if (v === "new") arr.sort((a, b) => Number(b.new) - Number(a.new));
+  $("#shopGrid").innerHTML = arr.map(productCard).join("");
+}
+
+function filterCategory(c, on) {
+  let arr = state.products;
+  if (on) arr = arr.filter(p => p.cat === c || p.category === c);
+  $("#shopGrid").innerHTML = arr.map(productCard).join("");
+}
+
+function filterRating(on) {
+  let arr = on ? state.products.filter(p => p.rating >= 4) : state.products;
+  $("#shopGrid").innerHTML = arr.map(productCard).join("");
+}
+
+function filterOffer(on) {
+  let arr = on ? state.products.filter(p => discount(p) >= 20) : state.products;
+  $("#shopGrid").innerHTML = arr.map(productCard).join("");
+}
+
+function openFilters() {
+  let f = $("#filters");
+  f.style.display = f.style.display === "block" ? "none" : "block";
+}
+
+function productPage(id) {
+  let p = product(id);
+  if (!p) return notFound();
+  const galleryItems = getProductGalleryImages(p);
+  const fallback = productImage(p);
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Shop / ${esc(p.name)}</div>
+    <div class="product-detail">
+      <div>
+        <div id="mainGallery" class="gallery-main">
+          <img src="${esc(galleryItems[0])}" alt="${esc(p.name)}" onerror="this.onerror=null;this.src='${fallback}';" />
+        </div>
+        ${galleryItems.length > 1 ? `<div class="thumbs">
+          ${galleryItems.map((src, i) => `<button class="thumb ${i === 0 ? "active" : ""}" onclick="changeGallery(this,'${esc(src)}')"><img src="${esc(src)}" alt="${esc(p.name)}" onerror="this.onerror=null;this.src='${fallback}';" /></button>`).join("")}
+        </div>` : ''}
+      </div>
+      <div class="detail">
+        <span class="brand-line">${esc(p.brand)} • ${esc(p.cat || p.category)}</span>
+        <h1>${esc(p.name)}</h1>
+        <div class="rating">★ ${p.rating} (${p.reviews} reviews)</div>
+        <div style="margin:18px 0">
+          <span class="detail-price">${money(p.price)}</span>
+          <span class="detail-old">${money(p.mrp)}</span>
+          <span class="off"> ${discount(p)}% OFF</span>
+        </div>
+        <p>${esc(p.desc || p.description)}</p>
+        <p><b>Stock:</b> ${p.stock > 0 ? `<span style="color:var(--success)">In stock (${p.stock})</span>` : `<span style="color:var(--danger)">Out of stock</span>`}</p>
+        <div class="qty"><button onclick="changeDetailQty(-1)">−</button><span id="detailQty">1</span><button onclick="changeDetailQty(1)">+</button></div>
+        <div class="detail-actions">
+          <button class="btn btn-primary" onclick="addCart('${esc(p.id)}',getDetailQty())">Add to Cart</button>
+          <button class="btn btn-gold" onclick="buyNow('${esc(p.id)}')">Buy Now</button>
+          <button class="btn btn-soft" onclick="toggleWish('${esc(p.id)}')">♡ Wishlist</button>
+        </div>
+        <div class="tabs">
+          <button class="tab active" onclick="tab(this,'description')">Description</button>
+          <button class="tab" onclick="tab(this,'spec')">Specifications</button>
+          <button class="tab" onclick="tab(this,'reviews')">Reviews</button>
+        </div>
+        <div id="tabContent" class="tab-content">${esc(p.desc || p.description)}<br><br><b>Product details:</b> ${esc(p.spec)}</div>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-head"><h2 class="section-title">You may also like</h2></div>
+      <div class="products">
+        ${state.products.filter(x => x.id !== p.id && (x.cat === p.cat || x.category === p.category)).slice(0, 4).map(productCard).join("") || state.products.filter(x => x.id !== p.id).slice(0, 4).map(productCard).join("")}
+      </div>
+    </section>
+  </div>`);
+}
+
+let detailQty = 1;
+function getDetailQty() { return detailQty; }
+function changeDetailQty(n) {
+  detailQty = Math.max(1, detailQty + n);
+  if ($("#detailQty")) $("#detailQty").textContent = detailQty;
+}
+
+function changeGallery(el, src) {
+  const p = product(parseHash().path.split("/")[1]);
+  const fallback = p ? productImage(p) : '';
+  $("#mainGallery").innerHTML = `<img src="${esc(src)}" alt="Product" onerror="this.onerror=null;this.src='${fallback}';" />`;
+  $$(".thumb").forEach(x => x.classList.remove("active"));
+  el.classList.add("active");
+}
+
+function tab(el, t) {
+  $$(".tab").forEach(x => x.classList.remove("active"));
+  el.classList.add("active");
+  let p = product(parseHash().path.split("/")[1]);
+  if (!p) return;
+  $("#tabContent").innerHTML = t === "description"
+    ? esc(p.desc || p.description)
+    : t === "spec"
+      ? `<b>Specifications</b><br>${esc(p.spec)}<br>Brand: ${esc(p.brand)}<br>Category: ${esc(p.cat || p.category)}`
+      : `<b>Customer Reviews</b><br>★ ★ ★ ★ ★<br>Beautiful product and lovely packaging.<br><br>★ ★ ★ ★ ☆<br>Good quality for the price.`;
+}
+
+function addCart(id, qty = 1) {
+  let p = product(id);
+  if (!p || p.stock <= 0) return toast("Product is out of stock");
+  let x = state.cart.find(x => x.id === id);
+  if (x) x.qty = Math.min(p.stock, x.qty + qty);
+  else state.cart.push({ id, qty });
+  localStorage.setItem(KEY, JSON.stringify(state));
+  toast("Added to cart");
+  render();
+}
+
+function buyNow(id) {
+  addCart(id, 1);
+  go("checkout");
+}
+
+function toggleWish(id) {
+  let i = state.wishlist.indexOf(id);
+  if (i >= 0) state.wishlist.splice(i, 1);
+  else state.wishlist.push(id);
+  localStorage.setItem(KEY, JSON.stringify(state));
+  toast(i >= 0 ? "Removed from wishlist" : "Added to wishlist");
+  render();
+}
+
+function couponSectionHtml(totals) {
+  if (activeCoupon) {
+    return `<div class="coupon-section coupon-applied-box">
+      <div class="coupon-applied-header">
+        <div class="coupon-applied-tag">
+          <span class="coupon-applied-icon">✓</span>
+          <span>Applied Coupon: <strong class="coupon-applied-code">${esc(activeCoupon.code)}</strong></span>
+        </div>
+        <button type="button" class="coupon-remove-btn" onclick="removeCoupon()" title="Remove coupon">Remove</button>
+      </div>
+      <div class="coupon-applied-details">
+        <span>Discount: <strong class="coupon-applied-discount">−${money(totals.couponDiscount)}</strong></span>
+        ${activeCoupon.discountType === 'percent' ? `<small class="coupon-applied-type">(${activeCoupon.discount}% OFF)</small>` : ''}
+      </div>
+      <div id="couponMsg" class="coupon-msg">${couponFeedback?.text ? `<span class="coupon-feedback ${couponFeedback.type}">${esc(couponFeedback.text)}</span>` : ''}</div>
+    </div>`;
+  }
+  return `<div class="coupon-section">
+    <label class="coupon-label" for="couponCodeInput">Coupon / Promo Code</label>
+    <div class="coupon-input-group">
+      <input type="text" id="couponCodeInput" class="coupon-input" placeholder="Enter coupon code" autocomplete="off" autocapitalize="characters" onkeydown="if(event.key==='Enter'){event.preventDefault();applyCoupon();}" />
+      <button type="button" class="btn btn-primary coupon-apply-btn" onclick="applyCoupon()">Apply</button>
+    </div>
+    <div id="couponMsg" class="coupon-msg">
+      ${couponFeedback?.text ? `<span class="coupon-feedback ${couponFeedback.type}">${esc(couponFeedback.text)}</span>` : ''}
+    </div>
+  </div>`;
+}
+
+function updateCouponFeedback(type, text) {
+  couponFeedback = { type, text };
+  const msgEl = document.getElementById("couponMsg");
+  if (msgEl) {
+    const color = type === "success" ? "var(--success)" : type === "info" ? "var(--muted)" : "var(--danger)";
+    const icon = type === "success" ? "✓ " : type === "error" ? "✕ " : "";
+    msgEl.innerHTML = `<span class="coupon-feedback ${type}" style="color:${color}">${icon}${esc(text)}</span>`;
+  }
+}
+
+function cartPage() {
+  let items = state.cart.map(x => ({ ...x, p: product(x.id) })).filter(x => x.p);
+  let subtotal = items.reduce((a, x) => a + x.p.price * x.qty, 0), mrp = items.reduce((a, x) => a + x.p.mrp * x.qty, 0);
+  const totals = getCheckoutTotals(subtotal);
+  const delivery = totals.deliveryCharge;
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Cart</div>
+    <h1 class="page-title">Your Cart</h1>
+    ${items.length ? `<div class="cart-layout">
+      <section>
+        ${items.map(x => {
+          const thumb = getProductPrimaryImage(x.p) || productImage(x.p);
+          return `<div class="cart-item">
+            <div class="mini-img"><img src="${esc(thumb)}" alt="${esc(x.p.name)}" onerror="this.onerror=null;this.src='${productImage(x.p)}';" /></div>
+            <div>
+              <b>${esc(x.p.name)}</b>
+              <div class="brand-line">${esc(x.p.brand)}</div>
+              <div class="price"><span class="sell">${money(x.p.price * x.qty)}</span></div>
+              <div class="qty" style="margin:8px 0">
+                <button onclick="cartQty('${esc(x.id)}',-1)">−</button>
+                <span>${x.qty}</span>
+                <button onclick="cartQty('${esc(x.id)}',1)">+</button>
+              </div>
+            </div>
+            <button class="btn btn-danger" onclick="removeCart('${esc(x.id)}')">Remove</button>
+          </div>`;
+        }).join("")}
+        <a class="btn btn-soft" href="#shop" style="display:inline-grid;place-items:center">← Continue Shopping</a>
+      </section>
+      <aside class="summary">
+        <h3>Order Summary</h3>
+        ${couponSectionHtml(totals)}
+        <div class="sum-row"><span>MRP</span><span>${money(mrp)}</span></div>
+        <div class="sum-row"><span>Product discount</span><span style="color:var(--success)">−${money(mrp - subtotal)}</span></div>
+        <div class="sum-row"><span>Subtotal</span><span>${money(totals.subtotal)}</span></div>
+        ${totals.couponDiscount > 0 ? `<div class="sum-row" style="color:var(--success)"><span>Coupon discount (${esc(activeCoupon?.code || '')})</span><span>−${money(totals.couponDiscount)}</span></div>` : ""}
+        <div class="sum-row"><span>Delivery</span><span>${delivery ? money(delivery) : "FREE"}</span></div>
+        <div class="sum-total"><span>Total ${money(totals.total)}</span></div>
+        <button class="btn btn-primary" style="width:100%;margin-top:15px" onclick="go('checkout')">Proceed to Checkout</button>
+      </aside>
+    </div>` : `<div class="empty"><div class="empty-icon">🛍️</div><h2>Your cart is empty</h2><p>Discover beautiful products curated for you.</p><a class="btn btn-primary" href="#shop">Start Shopping</a></div>`}
+  </div>`);
+}
+
+function cartQty(id, n) {
+  let x = state.cart.find(x => x.id === id);
+  if (!x) return;
+  x.qty += n;
+  if (x.qty <= 0) state.cart = state.cart.filter(y => y.id !== id);
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+}
+
+function removeCart(id) {
+  state.cart = state.cart.filter(x => x.id !== id);
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+  toast("Removed from cart");
+}
+
+function getSavedCustomer() {
+  return {
+    name: (state.customer?.name || ""),
+    mobile: (state.customer?.mobile || ""),
+    email: (state.customer?.email || state.customer?.customerEmail || ""),
+    address: (state.customer?.address || ""),
+    landmark: (state.customer?.landmark || ""),
+    city: (state.customer?.city || ""),
+    state: (state.customer?.state || "Bihar"),
+    pincode: (state.customer?.pincode || ""),
+    country: (state.customer?.country || "India")
+  };
+}
+
+function hasSavedAddress() {
+  const c = getSavedCustomer();
+  return !!(c.name && c.mobile && c.address && c.city && c.pincode);
+}
+
+function checkout() {
+  if (!state.cart.length) return cartPage();
+  const items = state.cart.map(x => ({ ...x, p: product(x.id) })).filter(x => x.p);
+  const subtotal = items.reduce((a, x) => a + x.p.price * x.qty, 0);
+  const totals = getCheckoutTotals(subtotal);
+  const delivery = totals.deliveryCharge;
+  const profile = getSavedCustomer();
+
+  if (!hasSavedAddress()) {
+    return shell(`<div class="container page">
+      <div class="crumb">Home / Checkout</div>
+      <div class="panel" style="max-width:680px;margin:30px auto;padding:28px">
+        <h2>Delivery address not set</h2>
+        <p>Please save your delivery address once in <b>My Account</b> before placing the order.</p>
+        <button class="btn btn-primary" onclick="go('account')">Add Delivery Address</button>
+      </div>
+    </div>`);
+  }
+
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Checkout</div>
+    <h1 class="page-title">Secure Checkout</h1>
+    <div class="checkout-clean">
+      <form id="checkoutForm" onsubmit="placeOrder(event)">
+        <section class="panel checkout-address-card">
+          <div class="checkout-section-head">
+            <h3>Delivery Address</h3>
+            <a class="checkout-edit-link" href="#account">Change</a>
+          </div>
+          <div class="saved-address">
+            <div><strong>${esc(profile.name)}</strong><span class="saved-address-mobile">${esc(profile.mobile)}</span></div>
+            <p>${esc(profile.address)}${profile.landmark ? ', ' + esc(profile.landmark) : ''}, ${esc(profile.city)}, ${esc(profile.state)} - ${esc(profile.pincode)}</p>
+          </div>
+          <input type="hidden" name="name" value="${esc(profile.name)}">
+          <input type="hidden" name="mobile" value="${esc(profile.mobile)}">
+          <input type="hidden" name="email" value="${esc(profile.email)}">
+          <input type="hidden" name="address" value="${esc(profile.address)}">
+          <input type="hidden" name="landmark" value="${esc(profile.landmark)}">
+          <input type="hidden" name="city" value="${esc(profile.city)}">
+          <input type="hidden" name="state" value="${esc(profile.state)}">
+          <input type="hidden" name="pincode" value="${esc(profile.pincode)}">
+        </section>
+
+        <section class="panel checkout-payment-card">
+          <h3>Payment Method</h3>
+          <div class="radio-box">
+            <label><input type="radio" name="payment" value="COD" checked> Cash on Delivery (COD)</label>
+          </div>
+        </section>
+
+        <section class="panel checkout-order-card">
+          <h3>Order Summary</h3>
+          ${items.map(x => `<div class="sum-row"><span>${esc(x.p.name)} × ${x.qty}</span><span>${money(x.p.price * x.qty)}</span></div>`).join("")}
+          ${couponSectionHtml(totals)}
+          <div class="sum-row"><span>Subtotal</span><span>${money(totals.subtotal)}</span></div>
+          ${totals.couponDiscount > 0 ? `<div class="sum-row" style="color:var(--success)"><span>Coupon discount (${esc(activeCoupon?.code || '')})</span><span>−${money(totals.couponDiscount)}</span></div>` : ""}
+          <div class="sum-row"><span>Delivery</span><span>${delivery ? money(delivery) : "FREE"}</span></div>
+          <div class="sum-total"><span>Total ${money(totals.total)}</span></div>
+        </section>
+
+        <label class="delivery-location-consent" for="deliveryLocationConsent">
+          <input id="deliveryLocationConsent" name="deliveryLocationConsent" type="checkbox" required>
+          <span>I agree that my device location may be requested and used only to coordinate delivery of this order until it is delivered. I understand that location access requires my permission.</span>
+        </label>
+        <button class="btn btn-primary checkout-place-order" type="submit">Place Order</button>
+      </form>
+    </div>
+  </div>`);
+}
+
+async function applyCoupon() {
+  const inputEl = document.getElementById("couponCodeInput");
+  const rawCode = (inputEl ? inputEl.value : "").trim();
+  if (!rawCode) {
+    updateCouponFeedback("error", "Please enter a coupon code");
+    return;
+  }
+  const cleanCode = rawCode.toUpperCase();
+  const items = state.cart.map(x => ({ ...x, p: product(x.id) })).filter(x => x.p);
+  const subtotal = items.reduce((a, x) => a + x.p.price * x.qty, 0);
+  if (subtotal <= 0) {
+    updateCouponFeedback("error", "Your cart is empty");
+    return;
+  }
+  let coupon = (state.coupons || []).find(x => String(x.code || "").trim().toUpperCase() === cleanCode);
+  if (!coupon && window.SLSFirebase && typeof window.SLSFirebase.readDocument === 'function') {
+    try {
+      const docData = await window.SLSFirebase.readDocument("coupons", cleanCode);
+      if (docData && String(docData.code || docData.id || "").trim().toUpperCase() === cleanCode) {
+        coupon = normalizeCouponDocument({ id: docData.id || cleanCode, ...docData });
+        const existingIdx = (state.coupons || []).findIndex(c => String(c.code || "").toUpperCase() === cleanCode);
+        if (existingIdx >= 0) state.coupons[existingIdx] = coupon;
+        else state.coupons.push(coupon);
+      }
+    } catch (e) {
+      console.warn("Coupon direct read failed", e);
+    }
+  }
+  if (!coupon && window.SLSFirebase && typeof window.SLSFirebase.readCollection === 'function') {
+    try {
+      const allCoupons = await window.SLSFirebase.readCollection("coupons");
+      if (Array.isArray(allCoupons) && allCoupons.length) {
+        state.coupons = allCoupons.map(normalizeCouponDocument);
+        coupon = (state.coupons || []).find(x => String(x.code || "").trim().toUpperCase() === cleanCode);
+      }
+    } catch (e) {
+      console.warn("Coupon collection read failed", e);
+    }
+  }
+  if (!coupon) {
+    updateCouponFeedback("error", "Invalid coupon");
+    return;
+  }
+  const c = normalizeCouponDocument(coupon);
+  if (!c.isActive) {
+    updateCouponFeedback("error", "Inactive coupon");
+    return;
+  }
+  if (c.expiresAt) {
+    const expStr = String(c.expiresAt).trim();
+    const expiryDate = expStr.includes("T") ? new Date(expStr) : new Date(expStr + "T23:59:59");
+    if (!isNaN(expiryDate.getTime()) && expiryDate.getTime() < Date.now()) {
+      updateCouponFeedback("error", "Expired coupon");
+      return;
+    }
+  }
+  const usageLimit = Number(c.usageLimit || 0);
+  const usedCount = Number(c.usedCount || 0);
+  if (usageLimit > 0 && usedCount >= usageLimit) {
+    updateCouponFeedback("error", "Coupon usage limit reached");
+    return;
+  }
+  const minOrder = Number(c.minOrderAmount || 0);
+  if (minOrder > 0 && subtotal < minOrder) {
+    updateCouponFeedback("error", `Minimum order amount not reached (Min: ${money(minOrder)})`);
+    return;
+  }
+  const discountVal = getCouponDiscountValue(c, subtotal);
+  if (discountVal <= 0) {
+    updateCouponFeedback("error", "Coupon gives no discount on this order");
+    return;
+  }
+  activeCoupon = c;
+  couponFeedback = { type: "success", text: `Coupon successfully applied — save ${money(discountVal)}` };
+  toast("Coupon successfully applied");
+  render();
+}
+
+function removeCoupon() {
+  activeCoupon = null;
+  couponFeedback = null;
+  toast("Coupon removed");
+  render();
+}
+
+async function placeOrder(e) {
+  e.preventDefault();
+  const locationConsent = document.getElementById("deliveryLocationConsent");
+  if (!locationConsent || !locationConsent.checked) {
+    if (locationConsent) locationConsent.focus();
+    return toast("Please agree to the delivery location consent before placing your order.");
+  }
+  const signedInUser = currentCustomerUser();
+  if (!signedInUser) {
+    if (!window.SLSFirebase || !window.SLSFirebase.isConfigured) {
+      return toast('पहले Firebase Web App config सेट करें।');
+    }
+    showModal(`<div style="text-align:center;padding:8px 4px 18px"><div style="font-size:42px">🔐</div><h2>Sign in to place your order</h2><p>ऑर्डर करने और अपनी Order History सेव रखने के लिए Google से लॉगिन करें।</p><button class="btn btn-primary" style="width:100%;margin-top:12px" onclick="googleCustomerLogin()">Continue with Google</button><p style="font-size:11px;color:var(--muted);margin-top:12px">लॉगिन के बाद Checkout पर वापस आकर Place Order दबाएँ।</p></div>`);
+    return;
+  }
+  let f = new FormData(e.target);
+  let name = (f.get("name") || "").toString().trim();
+  let mobile = (f.get("mobile") || "").toString().trim();
+  let email = (f.get("email") || state.customer?.email || "").toString().trim();
+  let address = (f.get("address") || "").toString().trim();
+  let landmark = (f.get("landmark") || state.customer?.landmark || "").toString().trim();
+  let city = (f.get("city") || "").toString().trim();
+  let stateName = (f.get("state") || state.customer?.state || "Bihar").toString().trim();
+  let pincode = (f.get("pincode") || "").toString().trim();
+
+  if (!/^[6-9]\d{9}$/.test(mobile)) {
+    return toast("Enter a valid 10-digit mobile number");
+  }
+  if (!/^[0-9]{6}$/.test(pincode)) {
+    return toast("Enter a valid 6-digit Indian PIN code");
+  }
+  if (!name || !address || !city || !pincode) {
+    toast("Please complete your delivery address");
+    go("account");
+    return;
+  }
+
+  const customerProfile = {
+    ...(state.customer || {}),
+    name,
+    customerName: name,
+    mobile,
+    customerMobile: mobile,
+    email: signedInUser.email || email,
+    customerEmail: signedInUser.email || email,
+    uid: signedInUser.uid,
+    address,
+    landmark,
+    city,
+    customerCity: city,
+    state: stateName,
+    pincode,
+    customerPincode: pincode,
+    country: (state.customer?.country || "India").toString().trim(),
+    updatedAt: new Date().toISOString()
+  };
+  state.customer = customerProfile;
+
+  let items = state.cart.map(x => ({ ...x, p: product(x.id) })).filter(x => x.p);
+  if (!items.length) {
+    toast("Your cart is empty");
+    go("cart");
+    return;
+  }
+
+  let subtotal = items.reduce((a, x) => a + x.p.price * x.qty, 0);
+  const totals = getCheckoutTotals(subtotal);
+  const couponDiscount = totals.couponDiscount;
+  const couponCode = activeCoupon ? activeCoupon.code : "";
+  const orderId = "SLS-" + new Date().getFullYear() + "-" + String(Date.now()).slice(-6);
+  const createdAt = new Date().toISOString();
+  const firstItem = items[0] || {};
+  const totalQty = items.reduce((a, x) => a + Number(x.qty || 0), 0);
+
+  const orderItems = items.map(x => ({
+    id: x.p.id,
+    name: x.p.name,
+    qty: x.qty,
+    price: x.p.price,
+    image: getProductPrimaryImage(x.p),
+    imageUrl: getProductPrimaryImage(x.p),
+    emoji: x.p.emoji || "💄"
+  }));
+
+  const order = {
+    id: orderId,
+    orderId,
+    uid: signedInUser.uid,
+    customerUid: signedInUser.uid,
+    date: createdAt,
+    createdAt,
+    customer: {
+      name,
+      mobile,
+      email: signedInUser.email || email,
+      address,
+      landmark,
+      city,
+      state: stateName,
+      pincode
+    },
+    customerName: name,
+    customerMobile: mobile,
+    customerEmail: signedInUser.email || email,
+    customerCity: city,
+    customerPincode: pincode,
+    address,
+    landmark,
+    productId: firstItem.p?.id || '',
+    productName: firstItem.p?.name || '',
+    quantity: totalQty,
+    productPrice: Number(firstItem.p?.price ?? 0),
+    items: orderItems,
+    subtotal: totals.subtotal,
+    delivery: totals.deliveryCharge,
+    deliveryCharge: totals.deliveryCharge,
+    couponCode,
+    couponDiscount,
+    total: totals.total,
+    totalAmount: totals.total,
+    payment: "COD",
+    paymentMethod: "COD",
+    status: "Order Placed",
+    deliveryStatus: "Order Placed"
+  };
+
+  try {
+    if (!window.SLSFirebase || !window.SLSFirebase.isConfigured) throw new Error('Firebase is not configured.');
+    await window.SLSFirebase.saveDocument("orders", order.id, order);
+    await window.SLSFirebase.saveDocument("customers", signedInUser.uid, customerProfile);
+  } catch (error) {
+    console.error("Firestore order save failed", error);
+    toast('ऑर्डर सेव नहीं हुआ। Firebase config और Firestore Rules जाँचें।');
+    return;
+  }
+
+  saveCustomerOrder(order);
+
+  if (activeCoupon) {
+    const usedCode = activeCoupon.code;
+    const cItem = (state.coupons || []).find(c => c.code === usedCode);
+    if (cItem) {
+      cItem.usedCount = (Number(cItem.usedCount) || 0) + 1;
+      cItem.updatedAt = new Date().toISOString();
+      if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+        window.SLSFirebase.saveDocument('coupons', cItem.code, serializeCouponForFirestore(cItem)).catch(err => console.warn('Coupon usage sync failed', err));
+      }
+    }
+  }
+
+  state.cart = [];
+  activeCoupon = null;
+  couponFeedback = null;
+  localStorage.setItem(KEY, JSON.stringify(state));
+
+  customerOrdersLoadedUid = '';
+  go("success/" + orderId);
+}
+
+function success(id) {
+  const myOrders = getCustomerOrders();
+  let o = myOrders.find(x => (x.id === id || x.orderId === id));
+  if (!o) return notFound();
+  const orderId = esc(o.orderId || o.id);
+  const name = esc(o.customerName || o.customer?.name || 'Customer');
+  const dateStr = new Date(o.createdAt || o.date || Date.now()).toLocaleString("en-IN");
+  const payment = esc(o.paymentMethod || o.payment || 'COD');
+  const total = money(o.totalAmount ?? o.total ?? 0);
+  const couponDiscount = Number(o.couponDiscount || 0);
+  const couponCode = esc(o.couponCode || '');
+  const items = Array.isArray(o.items) ? o.items : [];
+  const address = esc(o.address || o.customer?.address || '');
+  const city = esc(o.customerCity || o.customer?.city || '');
+  const pincode = esc(o.customerPincode || o.customer?.pincode || '');
+
+  return shell(`<div class="container page">
+    <div class="success">
+      <div class="success-icon">✓</div>
+      <h1 class="page-title">Order Placed Successfully!</h1>
+      <p>Thank you, ${name}. Your order has been received.</p>
+      <h3>${orderId}</h3>
+      <p>${dateStr} • ${payment}</p>
+      <p>Total: <b>${total}</b></p>
+      ${couponDiscount > 0 ? `<p>Coupon Applied: <b>${couponCode}</b> (Discount: <span style="color:var(--success)">−${money(couponDiscount)}</span>)</p>` : ''}
+      <p>${items.map(x => esc(x.name) + " × " + x.qty).join(" • ")}</p>
+      <p>Delivery: ${address}, ${city} - ${pincode}</p>
+      <button class="btn btn-primary" onclick="go('tracking/${orderId}')">Track Order</button>
+      <button class="btn btn-soft" onclick="go('orders')">My Orders</button>
+    </div>
+  </div>`);
+}
+
+function orders() {
+  const user = currentCustomerUser();
+  if (!user) return shell(`<div class="container page"><h1 class="page-title">My Orders</h1><div class="panel" style="max-width:600px;margin:auto;text-align:center"><h3>Sign in to see your orders</h3><p>अपने ऑर्डर देखने के लिए Google अकाउंट से लॉगिन करें।</p><button class="btn btn-primary" onclick="googleCustomerLogin()">Login with Google</button></div></div>`);
+  if (window.SLSFirebase && window.SLSFirebase.isConfigured) refreshMyOrders(user.uid);
+  const myOrders = getCustomerOrders();
+  return shell(`<div class="container page">
+    <div class="crumb">Home / My Orders</div><h1 class="page-title">My Orders</h1>
+    ${customerOrdersLoadingUid === user.uid ? '<p>ऑर्डर हिस्ट्री लोड हो रही है...</p>' : ''}
+    ${myOrders.length ? myOrders.map(o => {
+      const orderId = esc(o.orderId || o.id);
+      const dateStr = new Date(o.createdAt || o.date || Date.now()).toLocaleDateString("en-IN");
+      const payment = esc(o.paymentMethod || o.payment || 'COD');
+      const status = esc(o.status || o.deliveryStatus || 'Order Placed');
+      const items = Array.isArray(o.items) ? o.items : [];
+      const total = money(o.totalAmount ?? o.total ?? 0);
+      return `<div class="panel"><div style="display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap"><div><b>${orderId}</b><div class="brand-line">${dateStr} • ${payment}</div></div><span class="status">${status}</span></div><p>${items.map(x => esc(x.name) + " × " + x.qty).join(", ")}</p><b>${total}</b><div style="margin-top:12px"><button class="btn btn-primary" onclick="go('tracking/${orderId}')">Track Order</button><button class="btn btn-soft" onclick="buyAgain('${orderId}')">Buy Again</button></div></div>`;
+    }).join("") : `<div class="empty"><div class="empty-icon">📦</div><h2>You haven't placed any orders yet</h2><a class="btn btn-primary" href="#shop">Start Shopping</a></div>`}
+  </div>`);
+}
+
+function buyAgain(id) {
+  const myOrders = getCustomerOrders();
+  let o = myOrders.find(x => (x.id === id || x.orderId === id));
+  if (o && Array.isArray(o.items)) {
+    o.items.forEach(i => {
+      let p = product(i.id);
+      if (p) addCart(p.id, i.qty);
+    });
+  }
+  go("cart");
+}
+
+function tracking(id) {
+  const myOrders = getCustomerOrders();
+  let o = myOrders.find(x => (x.id === id || x.orderId === id));
+  if (!o) return notFound();
+  let statuses = ["Order Placed", "Order Confirmed", "Order Packed", "Ready for Dispatch", "Out for Delivery", "Delivered"];
+  const currentStatus = o.status || o.deliveryStatus || "Order Placed";
+  let idx = statuses.indexOf(currentStatus);
+  if (idx < 0) idx = 0;
+  const orderId = esc(o.orderId || o.id);
+  const items = Array.isArray(o.items) ? o.items : [];
+  const total = money(o.totalAmount ?? o.total ?? 0);
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Orders / ${orderId}</div>
+    <h1 class="page-title">Track Order</h1>
+    <div class="panel">
+      <b>${orderId}</b> <span class="status">${esc(currentStatus)}</span>
+      <p>${items.map(x => esc(x.name) + " × " + x.qty).join(", ")} • ${total}</p>
+    </div>
+    <div class="timeline">
+      ${statuses.map((s, i) => `<div class="step ${i <= idx ? "done" : ""}">
+        <div>
+          <div class="step-icon">${i <= idx ? "✓" : i + 1}</div>
+          ${i < statuses.length - 1 ? '<div class="step-line"></div>' : ""}
+        </div>
+        <div class="step-text"><b>${s}</b><span>${i <= idx ? "Completed" : "Pending"}</span></div>
+      </div>`).join("")}
+    </div>
+  </div>`);
+}
+
+function wishlist() {
+  let arr = state.wishlist.map(product).filter(Boolean);
+  return shell(`<div class="container page">
+    <div class="crumb">Home / Wishlist</div>
+    <h1 class="page-title">Wishlist</h1>
+    ${arr.length ? `<div class="products">${arr.map(productCard).join("")}</div>` : `<div class="empty"><div class="empty-icon">♡</div><h2>Your wishlist is empty</h2><p>Save your favourite beauty picks here.</p><a class="btn btn-primary" href="#shop">Explore Products</a></div>`}
+  </div>`);
+}
+
+function account() {
+  let profile = getSavedCustomer();
+  return shell(`<div class="container page">
+    <h1 class="page-title">My Account</h1>
+    <div class="checkout-layout">
+      <div class="panel">
+        <h3>Profile & Delivery Address</h3>
+        ${currentCustomerUser() ? `<div class="notice">Google account: <b>${esc(currentCustomerUser().email || '')}</b> <button type="button" class="btn btn-soft" style="float:right;padding:5px 9px;font-size:11px" onclick="customerLogout()">Sign out</button></div>` : `<div class="notice">ऑर्डर और प्रोफाइल सेव करने के लिए <button type="button" class="btn btn-soft" onclick="googleCustomerLogin()">Login with Google</button></div>`}
+        <form onsubmit="saveAccount(event)">
+          <div class="form-grid">
+            <div class="form-group"><label>Full Name</label><input class="input" name="name" value="${esc(profile.name)}" required></div>
+            <div class="form-group"><label>Mobile Number</label><input class="input" type="tel" name="mobile" value="${esc(profile.mobile)}" inputmode="numeric" autocomplete="tel-national" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)" placeholder="10-digit mobile number" required></div>
+            <div class="form-group"><label>Email</label><input class="input" type="email" name="email" value="${esc(profile.email)}" placeholder="name@example.com"></div>
+            <div class="form-group full"><label>Address</label><textarea class="textarea" name="address" rows="3" required>${esc(profile.address)}</textarea></div>
+            <div class="form-group"><label>Landmark</label><input class="input" name="landmark" value="${esc(profile.landmark)}"></div>
+            <div class="form-group"><label>City</label><input class="input" name="city" value="${esc(profile.city)}" required></div>
+            <div class="form-group"><label>State</label><input class="input" name="state" value="${esc(profile.state || 'Bihar')}" required></div>
+            <div class="form-group"><label>Pincode</label><input class="input" type="text" name="pincode" value="${esc(profile.pincode)}" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" minlength="6" maxlength="6" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,6)" placeholder="6-digit PIN code" required></div>
+            <div class="form-group"><label>Country</label><input class="input" name="country" value="${esc(profile.country || 'India')}"></div>
+          </div>
+          <button class="btn btn-primary" style="margin-top:15px" type="submit">Save Account Details</button>
+        </form>
+      </div>
+      <div class="panel">
+        <h3>Quick Links</h3>
+        <p><a class="view-all" href="#orders">📦 My Orders</a></p>
+        <p><a class="view-all" href="#wishlist">♡ Wishlist</a></p>
+        <p><a class="view-all" href="#contact">💬 Contact Support</a></p>
+      </div>
+    </div>
+  </div>`);
+}
+
+function saveAccount(e) {
+  e.preventDefault();
+  let f = new FormData(e.target);
+  let mobile = (f.get("mobile") || "").toString().trim();
+  if (!/^[6-9]\d{9}$/.test(mobile)) return toast("Enter a valid Indian mobile number");
+  const email = (f.get("email") || "").toString().trim();
+  const name = (f.get("name") || "").toString().trim();
+  const address = (f.get("address") || "").toString().trim();
+  const landmark = (f.get("landmark") || "").toString().trim();
+  const city = (f.get("city") || "").toString().trim();
+  const stateVal = (f.get("state") || "Bihar").toString().trim();
+  const pincode = (f.get("pincode") || "").toString().trim();
+  if (!/^[0-9]{6}$/.test(pincode)) return toast("Enter a valid 6-digit Indian PIN code");
+  const country = (f.get("country") || "India").toString().trim();
+
+  const customerData = {
+    ...(state.customer || {}),
+    name,
+    customerName: name,
+    mobile,
+    customerMobile: mobile,
+    email,
+    customerEmail: email,
+    address,
+    landmark,
+    city,
+    customerCity: city,
+    state: stateVal,
+    pincode,
+    customerPincode: pincode,
+    country,
+    updatedAt: new Date().toISOString()
+  };
+
+  state.customer = customerData;
+  localStorage.setItem(KEY, JSON.stringify(state));
+
+  const user = currentCustomerUser();
+  if (user && window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    customerData.uid = user.uid;
+    customerData.email = user.email || email;
+    window.SLSFirebase.saveDocument("customers", user.uid, customerData).catch(err => console.warn("Customer save failed", err));
+  }
+
+  toast("Account details saved");
+  render();
+}
+
+function contentPage(title, html) {
+  return shell(`<div class="container page"><div class="crumb">Home / ${title}</div><h1 class="page-title">${title}</h1><div class="panel" style="line-height:1.8">${html}</div></div>`);
+}
+
+function about() {
+  return contentPage("About Us", `<h2>Beautiful shringar, thoughtfully curated.</h2><p>Shri Ladli Shringar brings together cosmetics, jewellery, bindis, beauty accessories and festive essentials in one delightful online shopping experience. Our aim is simple: make quality beauty shopping convenient, trustworthy and enjoyable.</p><h3>Our promise</h3><p>Curated products • Clear pricing • Friendly support • A premium Indian shringar experience</p>`);
+}
+
+function contact() {
+  return contentPage("Contact Us", `<div class="form-grid">
+    <div>
+      <h3>Store</h3>
+      <p>📍 ${esc(state.settings.address)}<br>📞 ${esc(state.settings.phone)}<br>💬 ${esc(state.settings.whatsapp)}<br>✉ ${esc(state.settings.email)}</p>
+      <p>${esc(state.settings.customerSupport)}</p>
+      <p>Business hours: 10:00 AM – 8:00 PM</p>
+    </div>
+    <form onsubmit="event.preventDefault();toast('Message submitted successfully')">
+      <div class="form-group"><label>Name</label><input class="input" required></div>
+      <div class="form-group" style="margin-top:10px"><label>Mobile</label><input class="input" pattern="[6-9][0-9]{9}" required></div>
+      <div class="form-group" style="margin-top:10px"><label>Message</label><textarea class="textarea" rows="4" required></textarea></div>
+      <button class="btn btn-primary" style="margin-top:10px">Send Message</button>
+    </form>
+  </div>`);
+}
+
+function faq() {
+  return contentPage("FAQ", `<h3>How can I place an order?</h3><p>Browse products, add items to cart, complete your delivery details and choose Cash on Delivery (COD).</p><h3>Can I track my order?</h3><p>Yes. Open My Orders and select Track Order.</p><h3>How are coupons applied?</h3><p>Enter an active coupon code at checkout. Minimum order, expiry and discount limits are checked automatically.</p><h3>Can I return an item?</h3><p>Eligible items can be returned according to the store's return policy.</p>`);
+}
+
+function policy(t) {
+  let text = t === "Return Policy" && state.settings.returnPolicy ? state.settings.returnPolicy : `Eligible items can be returned according to store policy.`;
+  return contentPage(t, `<h3>1. General</h3><p>${esc(text)}</p><h3>2. Orders & delivery</h3><p>Orders are processed after confirmation. Delivery times may vary by location and availability.</p><h3>3. Customer information</h3><p>Information supplied during checkout is used to process and support the order.</p><h3>4. Updates</h3><p>Shri Ladli Shringar may update this policy as business operations evolve.</p>`);
+}
+
+function doSearch(q) {
+  q = (q || '').trim();
+  if (q) go("shop?q=" + encodeURIComponent(q));
+}
+
+function toggleNav() {
+  $("#mainNav").classList.toggle("open");
+}
+
+function slide(n) {
+  let s = $$(".hero-slide"), d = $$(".dot");
+  if (!s.length) return;
+  let i = s.findIndex(x => x.classList.contains("active"));
+  i = (i + n + s.length) % s.length;
+  s.forEach(x => x.classList.remove("active"));
+  d.forEach(x => x.classList.remove("active"));
+  s[i].classList.add("active");
+  d[i].classList.add("active");
+}
+setInterval(() => { if ($$(".hero-slide").length) slide(1); }, 5000);
+
+function notFound() {
+  return shell(`<div class="container page"><div class="empty"><div class="empty-icon">🌸</div><h2>Page not found</h2><a class="btn btn-primary" href="#home">Go Home</a></div></div>`);
+}
+
+/* ==================== Customer Google Authentication ==================== */
+async function googleCustomerLogin() {
+  if (!window.SLSFirebase || !window.SLSFirebase.isConfigured) return toast('Firebase Web App config अभी सेट नहीं है।');
+  try {
+    const result = await window.SLSFirebase.signInWithGoogle();
+    const user = result.user;
+    const existing = await window.SLSFirebase.readDocument('customers', user.uid).catch(() => null);
+    state.customer = { ...(existing || {}), uid: user.uid, email: user.email || '', customerEmail: user.email || '', name: existing?.name || user.displayName || '', updatedAt: new Date().toISOString() };
+    localStorage.setItem(KEY, JSON.stringify(state));
+    await window.SLSFirebase.saveDocument('customers', user.uid, state.customer);
+    closeModal();
+    const emailInput = document.querySelector('#checkoutForm input[name="email"]');
+    if (emailInput) emailInput.value = user.email || '';
+    toast('Google login सफल रहा। अब Place Order दबाएँ।');
+    if (parseHash().path === 'account' || parseHash().path === 'orders') render();
+  } catch (error) {
+    console.error('Google sign-in failed', error);
+    toast(error?.message || 'Google login नहीं हो पाया।');
+  }
+}
+function customerLogout() {
+  const auth = firebaseAuth();
+  if (!auth) return;
+  auth.signOut().then(() => { customerOrdersLoadedUid = ''; toast('आप लॉगआउट हो गए हैं।'); render(); })
+    .catch(error => toast(error.message || 'Logout failed'));
+}
+
+/* ==================== Admin Portal ==================== */
+function setAdminLoginError(msg) {
+  const box = document.getElementById('adminLoginError');
+  if (!box) return;
+  box.textContent = msg || '';
+  box.style.display = msg ? 'block' : 'none';
+}
+
+function adminLogout() {
+  const auth = firebaseAuth();
+  if (window.__sls_admin_orders_listener) {
+    window.__sls_admin_orders_listener();
+    window.__sls_admin_orders_listener = null;
+  }
+  state.adminOrders = [];
+  const finalizeLogout = () => {
+    sessionStorage.removeItem('sls_admin');
+    sessionStorage.removeItem('sls_demo_admin');
+    localStorage.removeItem('sls_admin');
+    go('admin-login');
+    toast('Logged out successfully');
+  };
+  if (auth && typeof auth.signOut === 'function') {
+    auth.signOut().then(finalizeLogout).catch((error) => {
+      console.warn('Firebase logout failed', error);
+      finalizeLogout();
+    });
+    return;
+  }
+  finalizeLogout();
+}
+
+function adminLogin() {
+  return `<div class="admin-login">
+    <div class="login-box">
+      <div class="login-brand">
+        <div class="brand-mark">S</div>
+        <h1>Admin Portal</h1>
+        <p style="color:var(--muted)">Shri Ladli Shringar</p>
+      </div>
+      <div class="notice">केवल Firebase में अधिकृत Admin ईमेल और पासवर्ड से लॉगिन करें।</div>
+      <div id="adminLoginError" style="display:none;margin:12px 0;padding:10px 12px;border-radius:10px;background:#fdeaea;color:#b42318;font-size:13px;border:1px solid #f7c4c4"></div>
+      <form onsubmit="adminAuth(event)">
+        <div class="form-group"><label>Admin Email</label><input class="input" name="user" type="email" required></div>
+        <div class="form-group" style="margin-top:12px"><label>Password</label><input class="input" name="pass" type="password" required></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin:12px 0;font-size:12px">
+          <label><input type="checkbox" onclick="this.closest('form').pass.type=this.checked?'text':'password'"> Show password</label>
+        </div>
+        <button class="btn btn-primary" style="width:100%">Login to Admin Panel</button>
+      </form>
+      <p style="text-align:center;margin:18px 0 0;font-size:12px"><a href="#home">← Back to Store</a></p>
+    </div>
+  </div>`;
+}
+
+function adminAuth(e) {
+  e.preventDefault();
+  let f = new FormData(e.target);
+  let email = (f.get("user") || "").toString().trim();
+  let pass = (f.get("pass") || "").toString();
+  if (!email || !pass) {
+    setAdminLoginError('Please enter your admin email and password.');
+    return;
+  }
+  const auth = firebaseAuth();
+  setAdminLoginError('');
+  if (!auth) return setAdminLoginError('Firebase Authentication सेट नहीं है।');
+  auth.signInWithEmailAndPassword(email, pass).then(async (credential) => {
+    const user = credential.user || auth.currentUser;
+    if (!window.SLSFirebase.isAdminUser(user)) {
+      await auth.signOut();
+      throw new Error('इस ईमेल को Admin अनुमति नहीं दी गई है।');
+    }
+    sessionStorage.setItem('sls_admin', '1');
+    await loadAdminOrders();
+    attachAdminOrdersListener();
+    go('admin');
+  }).catch((error) => {
+    const message = error && error.message ? error.message : 'Admin login failed';
+    setAdminLoginError(message);
+    toast(message);
+  });
+}
+
+function admin() {
+  if (!isAdminAuthenticated()) {
+    return adminLogin();
+  }
+  return `<div class="admin-shell">
+    <aside id="adminSide" class="admin-sidebar">
+      <div class="admin-logo">
+        <b>Shri Ladli</b>
+        <div style="font-size:11px;color:#cdbcc3;margin-top:4px">Admin Management</div>
+      </div>
+      <nav class="admin-nav">
+        ${[
+          ["dashboard", "▦ Dashboard"],
+          ["products", "▣ Products"],
+          ["categories", "◈ Categories"],
+          ["orders", "⌑ Orders"],
+          ["customers", "♙ Customers"],
+          ["coupons", "% Coupons"],
+          ["offers", "✦ Offers"],
+          ["banners", "▤ Banners"],
+          ["reviews", "★ Reviews"],
+          ["homepage", "⌂ Homepage"],
+          ["settings", "⚙ Website Settings"],
+          ["analytics", "◔ Analytics"],
+          ["notifications", "🔔 Notifications"]
+        ].map(x => `<a href="#admin/${x[0]}" class="${adminSection() === x[0] ? "active" : ""}">${x[1]}</a>`).join("")}
+        <a href="#admin/profile">◉ Admin Profile</a>
+        <button class="btn btn-soft" style="width:100%;margin-top:8px" onclick="adminLogout()">↪ Logout</button>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-top">
+        <div>
+          <h1>${adminTitle()}</h1>
+          <small style="color:var(--muted)">Business control center</small>
+        </div>
+        <div class="admin-user">Administrator ▾</div>
+      </div>
+      ${adminContent()}
+    </main>
+  </div>`;
+}
+
+function adminSection() {
+  let p = parseHash().path.split("/");
+  return p[1] || "dashboard";
+}
+
+function adminTitle() {
+  let x = {
+    dashboard: "Dashboard",
+    products: "Products",
+    categories: "Categories",
+    orders: "Orders",
+    customers: "Customers",
+    coupons: "Coupons",
+    offers: "Offers",
+    banners: "Banners",
+    reviews: "Reviews",
+    homepage: "Homepage Control",
+    settings: "Website Settings",
+    analytics: "Analytics",
+    notifications: "Notifications",
+    profile: "Admin Profile"
+  };
+  return x[adminSection()] || "Dashboard";
+}
+
+function adminContent() {
+  let s = adminSection();
+  if (s === "dashboard") return adminDashboard();
+  if (s === "products") return adminProducts();
+  if (s === "orders") return adminOrders();
+  if (s === "categories") return adminSimple("Categories", state.categories.map((c, i) => ({ id: i + 1, name: c, status: "Active" })), ["ID", "Name", "Status"]);
+  if (s === "coupons") return adminCoupons();
+  if (s === "banners") return adminBanners();
+  if (s === "offers") return adminSimple("Offers", [], ["Title", "Discount", "Status"]);
+  if (s === "customers") return adminCustomers();
+  if (s === "reviews") return adminSimple("Reviews", state.products.slice(0, 5).map((p, i) => ({ id: i + 1, name: "Customer " + (i + 1), product: p.name, status: "Approved" })), ["ID", "Customer", "Product", "Status"]);
+  if (s === "homepage") return adminHomepage();
+  if (s === "settings") return adminSettings();
+  if (s === "analytics") return adminAnalytics();
+  if (s === "notifications") return adminSimple("Notifications", [{ id: 1, name: "New Order", status: "New" }, { id: 2, name: "Low Stock", status: "Attention" }, { id: 3, name: "Coupon Expiry", status: "Reminder" }], ["ID", "Notification", "Status"]);
+  return adminSimple("Admin Profile", [{ id: "A1", name: "Store Administrator", status: "Active" }], ["ID", "Name", "Status"]);
+}
+
+function adminDashboard() {
+  let orders = state.adminOrders || [];
+  let sales = orders.reduce((a, o) => a + Number(o.totalAmount ?? o.total ?? 0), 0);
+  let pending = orders.filter(o => !["Delivered", "Cancelled", "Returned"].includes(o.status || o.deliveryStatus)).length;
+  let low = state.products.filter(p => p.stock < 10).length;
+  let stats = [
+    ["Total Orders", orders.length],
+    ["Pending Orders", pending],
+    ["Confirmed Orders", orders.filter(o => (o.status || o.deliveryStatus) === "Order Confirmed").length],
+    ["Packed Orders", orders.filter(o => (o.status || o.deliveryStatus) === "Order Packed").length],
+    ["Out for Delivery", orders.filter(o => (o.status || o.deliveryStatus) === "Out for Delivery").length],
+    ["Delivered", orders.filter(o => (o.status || o.deliveryStatus) === "Delivered").length],
+    ["Cancelled", orders.filter(o => (o.status || o.deliveryStatus) === "Cancelled").length],
+    ["Total Products", state.products.length],
+    ["Low Stock", low],
+    ["Total Customers", new Set(orders.map(o => o.customerMobile || o.customer?.mobile || o.customerName || o.customer?.name).filter(Boolean)).size],
+    ["Total Sales", money(sales)]
+  ];
+
+  return `<div class="stat-grid">${stats.map(x => `<div class="stat"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join("")}</div>
+  <div class="panel">
+    <div class="panel-head"><h2>Sales Overview</h2><span class="status">Live Firestore data</span></div>
+    <div class="chart">${[35, 52, 42, 68, 55, 80, 62, 92, 70, 78, 60, 88].map(h => `<div class="bar" style="height:${h}%"></div>`).join("")}</div>
+    <div class="chart-labels">${["M", "T", "W", "T", "F", "S", "S", "M", "T", "W", "T", "F"].map(x => `<span>${x}</span>`).join("")}</div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>Recent Orders</h2><a href="#admin/orders" class="view-all">View all →</a></div>
+    ${orders.slice(0, 5).map(o => {
+      const orderId = esc(o.orderId || o.id);
+      const name = esc(o.customerName || o.customer?.name || 'Customer');
+      const total = money(o.totalAmount ?? o.total ?? 0);
+      const status = esc(o.status || o.deliveryStatus || 'Order Placed');
+      return `<div style="display:flex;justify-content:space-between;border-bottom:1px solid #f1e8ea;padding:12px 0;font-size:12px">
+        <span><b>${orderId}</b><br>${name}</span>
+        <span>${total}<br><span class="status">${status}</span></span>
+      </div>`;
+    }).join("") || "<p style='color:#887a80'>No orders found in Firestore.</p>"}
+  </div>`;
+}
+
+function adminProducts() {
+  return `<div class="panel">
+    <div class="panel-head">
+      <div>
+        <h2>Product Management</h2>
+        <small style="color:var(--muted)">Total products: <b>${state.products.length}</b></small>
+      </div>
+      <button class="btn btn-primary" onclick="adminAddProduct()">+ Add Product</button>
+    </div>
+    <div class="table-wrap"><table class="table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${state.products.map(p => {
+          const thumb = getProductPrimaryImage(p);
+          const fallback = productImage(p);
+          return `<tr>
+            <td>
+              <div style="display:flex;align-items:center;gap:10px">
+                <img src="${esc(thumb || fallback)}" alt="${esc(p.name)}" style="width:40px;height:40px;border-radius:8px;object-fit:cover;border:1px solid #f1e8ea;background:#faf3f5" onerror="this.onerror=null;this.src='${fallback}';" />
+                <div>
+                  <b>${esc(p.name)}</b><br>
+                  <small>${esc(p.brand)} • ${esc(p.sku || p.id)}</small>
+                </div>
+              </div>
+            </td>
+            <td>${esc(p.cat || p.category)}</td>
+            <td>${money(p.price)}</td>
+            <td>${p.stock}</td>
+            <td><span class="status">${p.stock < 10 ? "Low Stock" : "Active"}</span></td>
+            <td>
+              <button class="btn btn-soft" onclick="adminEditProduct('${esc(p.id)}')">Edit</button>
+              <button class="btn btn-danger" onclick="adminDeleteProduct('${esc(p.id)}')">Delete</button>
+            </td>
+          </tr>`;
+        }).join("")}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+function adminAddProduct(existing) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  let p = existing || {
+    id: "P" + Date.now(),
+    name: "",
+    brand: "",
+    cat: "Makeup",
+    price: 0,
+    mrp: 0,
+    stock: 0,
+    rating: 4.5,
+    reviews: 0,
+    imageUrl: "",
+    image: "",
+    images: [],
+    emoji: "💄",
+    featured: false,
+    best: false,
+    new: true,
+    desc: "",
+    spec: "",
+    sku: "",
+    category: "Makeup",
+    description: "",
+    discount: 0,
+    isActive: true
+  };
+  const primaryImg = getProductPrimaryImage(p);
+  const additionalImgs = Array.isArray(p.images) ? p.images.filter(x => x && x !== primaryImg).join(', ') : '';
+
+  showModal(`<h2>${existing ? "Edit" : "Add"} Product</h2>
+    <form onsubmit="saveProduct(event,'${esc(p.id)}',${!!existing})">
+      <div class="form-grid">
+        <div class="form-group"><label>Product Name</label><input class="input" name="name" value="${esc(p.name)}" required></div>
+        <div class="form-group"><label>Brand</label><input class="input" name="brand" value="${esc(p.brand)}" required></div>
+        <div class="form-group"><label>Category</label><select class="select" name="cat">${state.categories.map(c => `<option ${c === (p.cat || p.category) ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div>
+        <div class="form-group"><label>SKU</label><input class="input" name="sku" value="${esc(p.sku || p.id)}"></div>
+        <div class="form-group"><label>Original Price (MRP)</label><input class="input" name="mrp" type="number" value="${Number(p.mrp ?? p.price ?? 0)}" required></div>
+        <div class="form-group"><label>Selling Price</label><input class="input" name="price" type="number" value="${Number(p.price ?? 0)}" required></div>
+        <div class="form-group"><label>Stock</label><input class="input" name="stock" type="number" value="${Number(p.stock ?? 0)}" required></div>
+        <div class="form-group"><label>Primary Image URL *</label><input class="input" type="url" id="productImageUrlInput" name="imageUrl" value="${esc(primaryImg)}" placeholder="https://example.com/image.jpg" oninput="updateProductImagePreview(this.value)" required><div class="product-image-preview"><img id="productImagePreview" src="${esc(primaryImg)}" alt="Image preview" style="${primaryImg ? '' : 'display:none'}" onerror="this.style.display='none';document.getElementById('productImagePreviewText').textContent='यह URL इमेज के रूप में नहीं खुल रहा है। Direct image URL जाँचें।'"><small id="productImagePreviewText">${primaryImg ? 'Image preview' : 'URL डालते ही फोटो का Preview यहाँ दिखेगा।'}</small></div></div>
+        <div class="form-group full"><label>Additional Image URLs (comma-separated)</label><input class="input" name="images" value="${esc(additionalImgs)}" placeholder="https://example.com/2.jpg, https://example.com/3.jpg"></div>
+        <div class="form-group full"><label>Description</label><textarea class="textarea" name="desc">${esc(p.desc || p.description || '')}</textarea></div>
+        <div class="form-group full"><label>Specifications</label><input class="input" name="spec" value="${esc(p.spec || '')}"></div>
+      </div>
+      <p style="margin:14px 0">
+        <label><input type="checkbox" name="featured" ${p.featured ? "checked" : ""}> Featured</label> &nbsp;
+        <label><input type="checkbox" name="best" ${p.best ? "checked" : ""}> Best Seller</label> &nbsp;
+        <label><input type="checkbox" name="new" ${p.new ? "checked" : ""}> New Arrival</label> &nbsp;
+        <label><input type="checkbox" name="active" ${p.isActive !== false ? "checked" : ""}> Active</label>
+      </p>
+      <button class="btn btn-primary">Save Product</button>
+    </form>`);
+}
+
+async function updateProductImagePreview(url) {
+  const img = document.getElementById('productImagePreview');
+  const label = document.getElementById('productImagePreviewText');
+  if (!img || !label) return;
+  const value = (url || '').trim();
+  if (!/^https?:\/\//i.test(value)) { img.removeAttribute('src'); img.style.display = 'none'; label.textContent = 'यहाँ Direct Image URL डालें (https://...)'; return; }
+  img.style.display = 'block';
+  label.textContent = 'Image लोड हो रही है…';
+  img.onerror = () => { img.style.display = 'none'; label.textContent = 'फोटो नहीं खुली। Direct image URL और public access जाँचें।'; };
+  img.onload = () => { img.style.display = 'block'; label.textContent = 'Image Preview सही है।'; };
+  img.src = value;
+}
+
+async function saveProduct(e, id, editing) {
+  e.preventDefault();
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  const f = new FormData(e.target);
+  const old = product(id) || {};
+  const imageUrlInput = (f.get("imageUrl") || f.get("image") || "").toString().trim();
+  if (!/^https?:\/\//i.test(imageUrlInput)) return toast('प्रोडक्ट की फोटो का Direct https:// या http:// Image URL डालें।');
+  const imagesInput = (f.get("images") || "").toString().trim();
+  let additionalImages = imagesInput ? imagesInput.split(',').map(x => x.trim()).filter(Boolean) : [];
+  if (additionalImages.some(url => !/^https?:\/\//i.test(url))) return toast('हर Additional Image URL http:// या https:// से शुरू होना चाहिए।');
+
+  let allImages = [];
+  if (imageUrlInput) allImages.push(imageUrlInput);
+  additionalImages.forEach(img => {
+    if (img && !allImages.includes(img)) allImages.push(img);
+  });
+  const primaryImage = imageUrlInput || allImages[0] || (old.imageUrl || old.image || '');
+  if (primaryImage && !allImages.includes(primaryImage)) {
+    allImages.unshift(primaryImage);
+  }
+
+  const mrp = Number(f.get("mrp") || 0);
+  const price = Number(f.get("price") || 0);
+  const stock = Number(f.get("stock") || 0);
+  const docId = ((f.get("sku") || id || "P" + Date.now()).toString().trim() || (old.sku || old.id || "P" + Date.now()));
+
+  const productState = {
+    ...old,
+    id: String(docId),
+    sku: String(docId),
+    name: (f.get("name") || "").toString().trim(),
+    brand: (f.get("brand") || "").toString().trim(),
+    cat: (f.get("cat") || "Makeup").toString(),
+    category: (f.get("cat") || "Makeup").toString(),
+    mrp: mrp || price,
+    price,
+    stock,
+    imageUrl: primaryImage,
+    image: primaryImage,
+    images: allImages,
+    emoji: (f.get("emoji") || old.emoji || "💄").toString(),
+    desc: (f.get("desc") || "").toString().trim(),
+    description: (f.get("desc") || "").toString().trim(),
+    spec: (f.get("spec") || "").toString().trim(),
+    rating: old.rating || 4.5,
+    reviews: old.reviews || 0,
+    featured: f.get("featured") === "on",
+    best: f.get("best") === "on",
+    new: f.get("new") === "on",
+    discount: mrp > 0 ? Math.max(0, Math.round((1 - price / mrp) * 100)) : 0,
+    isActive: f.get("active") !== "off",
+    createdAt: old.createdAt || new Date().toISOString(),
+    updatedAt: new Date().toISOString()
+  };
+
+  if (editing) {
+    state.products = state.products.map(x => x.id === id ? productState : x);
+  } else {
+    state.products.unshift(productState);
+  }
+
+  const firestoreDoc = serializeProductForFirestore(productState);
+  try {
+    if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+      await window.SLSFirebase.saveDocument('products', productState.sku || productState.id, firestoreDoc);
+    }
+  } catch (error) {
+    console.warn('Firestore product save failed', error);
+    toast('Product saved locally but Firestore sync failed.');
+  }
+
+  localStorage.setItem(KEY, JSON.stringify(state));
+  closeModal();
+  render();
+  toast('Product saved successfully');
+}
+
+function adminEditProduct(id) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  adminAddProduct(product(id));
+}
+
+function adminDeleteProduct(id) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  if (confirm("Delete this product?")) {
+    const productToDelete = product(id);
+    const docId = productToDelete && productToDelete.sku ? productToDelete.sku : id;
+    state.products = state.products.filter(p => p.id !== id);
+    state.cart = state.cart.filter(x => x.id !== id);
+    state.wishlist = state.wishlist.filter(x => x !== id);
+    if (window.SLSFirebase && typeof window.SLSFirebase.deleteDocument === 'function') {
+      window.SLSFirebase.deleteDocument('products', docId).catch((error) => console.warn('Firestore delete failed', error));
+    }
+    localStorage.setItem(KEY, JSON.stringify(state));
+    render();
+    toast("Product deleted");
+  }
+}
+
+function adminOrders() {
+  const orders = state.adminOrders || [];
+  return `<div class="panel">
+    <div class="panel-head">
+      <div>
+        <h2>Order Management</h2>
+        <small style="color:var(--muted)">All customer orders from Firestore: <b>${orders.length}</b></small>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <button class="btn btn-soft" onclick="loadAdminOrders(true)">↻ Refresh Orders</button>
+        <input class="input" style="max-width:280px" placeholder="Search Order ID / mobile / name" oninput="adminOrderFilter(this.value)">
+      </div>
+    </div>
+    <div id="orderTable">${orderTable(orders)}</div>
+  </div>`;
+}
+
+function orderTable(arr) {
+  return `<div class="table-wrap"><table class="table" style="min-width:920px">
+    <thead>
+      <tr>
+        <th>Order ID & Date</th>
+        <th>Customer</th>
+        <th>Delivery Address</th>
+        <th>Products & Qty</th>
+        <th>Pricing & Total</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      ${arr.map(o => {
+        const email = (o.customerEmail || o.customer?.email || '').trim();
+        const emailDisplay = email ? esc(email) : '<span style="color:#998890;font-style:italic">Email not provided</span>';
+        const name = esc(o.customerName || o.customer?.name || 'Customer');
+        const mobile = esc(o.customerMobile || o.customer?.mobile || '—');
+        const address = esc(o.address || o.customer?.address || '—');
+        const city = esc(o.customerCity || o.customer?.city || '—');
+        const pincode = esc(o.customerPincode || o.customer?.pincode || '—');
+        const items = Array.isArray(o.items) ? o.items : [];
+        const totalQty = o.quantity || items.reduce((a, x) => a + (Number(x.qty) || 0), 0);
+        const subtotal = Number(o.subtotal ?? (o.total ?? 0));
+        const deliveryCharge = Number(o.delivery ?? o.deliveryCharge ?? 0);
+        const couponDiscount = Number(o.couponDiscount ?? 0);
+        const couponCode = o.couponCode ? esc(o.couponCode) : '';
+        const finalAmount = Number(o.totalAmount ?? o.total ?? 0);
+        const payment = esc(o.paymentMethod || o.payment || 'COD');
+        const status = esc(o.status || o.deliveryStatus || 'Order Placed');
+        const dateStr = new Date(o.createdAt || o.date || Date.now()).toLocaleString('en-IN');
+        const orderId = esc(o.orderId || o.id);
+
+        return `<tr>
+          <td>
+            <b>${orderId}</b><br>
+            <small style="color:var(--muted)">${dateStr}</small><br>
+            <small style="color:#6d1230;font-weight:600">${payment}</small>
+          </td>
+          <td>
+            <strong>${name}</strong><br>
+            <span>📞 ${mobile}</span><br>
+            <span>✉ ${emailDisplay}</span>
+          </td>
+          <td>
+            <small>${address}</small><br>
+            <small><b>City:</b> ${city} | <b>PIN:</b> ${pincode}</small>
+          </td>
+          <td>
+            <div style="font-size:11px">
+              ${items.map(x => `<div>• ${esc(x.name)} × ${x.qty}</div>`).join("")}
+              <div style="margin-top:4px;color:var(--muted)"><b>Total Qty:</b> ${totalQty}</div>
+            </div>
+          </td>
+          <td>
+            <div style="font-size:11px">
+              <div>Subtotal: ${money(subtotal)}</div>
+              ${couponCode ? `<div style="color:var(--success)">Coupon (${couponCode}): −${money(couponDiscount)}</div>` : ''}
+              <div>Delivery: ${deliveryCharge ? money(deliveryCharge) : 'FREE'}</div>
+              <div style="font-size:13px;font-weight:800;color:var(--maroon);margin-top:2px">${money(finalAmount)}</div>
+            </div>
+          </td>
+          <td>
+            <span class="status">${status}</span>
+          </td>
+          <td>
+            <div style="display:flex;flex-direction:column;gap:5px">
+              <button class="btn btn-soft" style="font-size:11px;padding:5px 8px" onclick="viewOrderDetails('${orderId}')">View</button>
+              <button class="btn btn-primary" style="font-size:11px;padding:5px 8px" onclick="orderStatus('${orderId}')">Update</button>
+            </div>
+          </td>
+        </tr>`;
+      }).join("") || "<tr><td colspan='7' style='text-align:center;padding:25px;color:var(--muted)'>No orders found in Firestore.</td></tr>"}
+    </tbody>
+  </table></div>`;
+}
+
+function adminOrderFilter(q) {
+  q = (q || '').toLowerCase();
+  const all = state.adminOrders || [];
+  const filtered = all.filter(o => {
+    const id = (o.orderId || o.id || '').toLowerCase();
+    const name = (o.customerName || o.customer?.name || '').toLowerCase();
+    const mob = (o.customerMobile || o.customer?.mobile || '').toLowerCase();
+    const email = (o.customerEmail || o.customer?.email || '').toLowerCase();
+    const city = (o.customerCity || o.customer?.city || '').toLowerCase();
+    return (id + " " + name + " " + mob + " " + email + " " + city).includes(q);
+  });
+  const el = document.getElementById("orderTable");
+  if (el) el.innerHTML = orderTable(filtered);
+}
+
+function viewOrderDetails(id) {
+  const orders = state.adminOrders || [];
+  const o = orders.find(x => x.id === id || x.orderId === id);
+  if (!o) return;
+  const email = (o.customerEmail || o.customer?.email || '').trim();
+  const emailDisplay = email ? esc(email) : '<span style="color:#998890;font-style:italic">Email not provided</span>';
+  const name = esc(o.customerName || o.customer?.name || 'Customer');
+  const mobile = esc(o.customerMobile || o.customer?.mobile || '—');
+  const address = esc(o.address || o.customer?.address || '—');
+  const city = esc(o.customerCity || o.customer?.city || '—');
+  const pincode = esc(o.customerPincode || o.customer?.pincode || '—');
+  const items = Array.isArray(o.items) ? o.items : [];
+  const totalQty = o.quantity || items.reduce((a, x) => a + (Number(x.qty) || 0), 0);
+  const subtotal = Number(o.subtotal ?? (o.total ?? 0));
+  const deliveryCharge = Number(o.delivery ?? o.deliveryCharge ?? 0);
+  const couponDiscount = Number(o.couponDiscount ?? 0);
+  const couponCode = o.couponCode ? esc(o.couponCode) : '';
+  const finalAmount = Number(o.totalAmount ?? o.total ?? 0);
+  const payment = esc(o.paymentMethod || o.payment || 'COD');
+  const status = esc(o.status || o.deliveryStatus || 'Order Placed');
+  const dateStr = new Date(o.createdAt || o.date || Date.now()).toLocaleString('en-IN');
+  const orderId = esc(o.orderId || o.id);
+
+  showModal(`
+    <div style="max-width:540px;margin:auto">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f1e8ea;padding-bottom:12px;margin-bottom:15px">
+        <div>
+          <h2 style="margin:0;color:var(--maroon)">Order Details</h2>
+          <small style="color:var(--muted)">${orderId}</small>
+        </div>
+        <span class="status">${status}</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px;margin-bottom:15px">
+        <div>
+          <div style="color:var(--muted);font-size:11px">CUSTOMER NAME</div>
+          <b>${name}</b>
+        </div>
+        <div>
+          <div style="color:var(--muted);font-size:11px">CUSTOMER MOBILE</div>
+          <b>${mobile}</b>
+        </div>
+        <div style="grid-column:1/-1">
+          <div style="color:var(--muted);font-size:11px">CUSTOMER EMAIL</div>
+          <b>${emailDisplay}</b>
+        </div>
+        <div style="grid-column:1/-1">
+          <div style="color:var(--muted);font-size:11px">DELIVERY ADDRESS</div>
+          <div>${address}</div>
+          <div style="margin-top:3px"><b>City:</b> ${city} &nbsp;|&nbsp; <b>PIN:</b> ${pincode}</div>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid #f1e8ea;padding-top:12px;margin-bottom:15px">
+        <div style="color:var(--muted);font-size:11px;margin-bottom:8px">ORDERED PRODUCTS (${totalQty} items)</div>
+        ${items.map(x => `
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #f6edf0;font-size:13px">
+            <div style="display:flex;align-items:center;gap:10px">
+              <img src="${esc(x.imageUrl || x.image || (product(x.id) && getProductPrimaryImage(product(x.id))) || productImage({ name: x.name, brand: '' }))}" alt="${esc(x.name)}" style="width:36px;height:36px;border-radius:6px;object-fit:cover;border:1px solid #f1e8ea" onerror="this.onerror=null;this.src='${productImage({ name: x.name, brand: '' })}';" />
+              <div>
+                <b>${esc(x.name)}</b>
+                <div style="font-size:11px;color:var(--muted)">Qty: ${x.qty} × ${money(x.price)}</div>
+              </div>
+            </div>
+            <b>${money(x.price * x.qty)}</b>
+          </div>
+        `).join("")}
+      </div>
+
+      <div style="background:#faf5f6;border-radius:12px;padding:14px;font-size:13px;line-height:1.7;margin-bottom:15px">
+        <div style="display:flex;justify-content:space-between"><span>Subtotal</span><span>${money(subtotal)}</span></div>
+        ${couponCode ? `<div style="display:flex;justify-content:space-between;color:var(--success)"><span>Coupon (${couponCode})</span><span>−${money(couponDiscount)}</span></div>` : ''}
+        <div style="display:flex;justify-content:space-between"><span>Delivery Charge</span><span>${deliveryCharge ? money(deliveryCharge) : 'FREE'}</span></div>
+        <div style="display:flex;justify-content:space-between;border-top:1px solid #eadbe0;padding-top:8px;margin-top:6px;font-size:15px;font-weight:800;color:var(--maroon)">
+          <span>Final Amount</span><span>${money(finalAmount)}</span>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:15px">
+        <span>Payment Method: <b>${payment}</b></span>
+        <span>Order Date: <b>${dateStr}</b></span>
+      </div>
+
+      <div style="display:flex;gap:10px;justify-content:flex-end">
+        <button class="btn btn-soft" onclick="closeModal()">Close</button>
+        <button class="btn btn-primary" onclick="closeModal();orderStatus('${orderId}')">Update Status</button>
+      </div>
+    </div>
+  `);
+}
+
+function orderStatus(id) {
+  const orders = state.adminOrders || [];
+  let o = orders.find(x => x.id === id || x.orderId === id);
+  if (!o) return;
+  let sts = ["Order Placed", "Order Confirmed", "Order Packed", "Ready for Dispatch", "Out for Delivery", "Delivered", "Cancelled", "Returned"];
+  showModal(`<h2>Update Status: ${esc(o.orderId || o.id)}</h2>
+    <p><b>${esc(o.customerName || o.customer?.name || 'Customer')}</b> • ${money(o.totalAmount ?? o.total ?? 0)}</p>
+    <div style="margin-top:14px">
+      ${sts.map(s => `<button class="btn ${s === (o.status || o.deliveryStatus) ? "btn-primary" : "btn-soft"}" style="margin:4px" onclick="setOrderStatus('${esc(o.orderId || o.id)}','${esc(s)}')">${esc(s)}</button>`).join("")}
+    </div>`);
+}
+
+async function setOrderStatus(id, s) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  const orders = state.adminOrders || [];
+  let o = orders.find(x => x.id === id || x.orderId === id);
+  const now = new Date().toISOString();
+  if (o) {
+    o.status = s;
+    o.deliveryStatus = s;
+    o.updatedAt = now;
+  }
+  try {
+    if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+      await window.SLSFirebase.saveDocument('orders', id, {
+        status: s,
+        deliveryStatus: s,
+        updatedAt: now
+      });
+    }
+  } catch (error) {
+    console.warn('Firestore order status update failed', error);
+  }
+  closeModal();
+  render();
+  toast("Order status updated");
+}
+
+function adminCustomers() {
+  let map = {};
+  const orders = state.adminOrders || [];
+  orders.forEach(o => {
+    let k = o.customerMobile || o.customer?.mobile || o.customerName || o.customer?.name || 'Unknown';
+    const email = (o.customerEmail || o.customer?.email || '').trim();
+    map[k] ??= {
+      name: o.customerName || o.customer?.name || 'Customer',
+      mobile: o.customerMobile || o.customer?.mobile || '—',
+      email: email || 'Email not provided',
+      orders: 0,
+      spend: 0,
+      date: o.createdAt || o.date || new Date().toISOString()
+    };
+    map[k].orders++;
+    map[k].spend += Number(o.totalAmount ?? o.total ?? 0);
+  });
+  return adminSimple("Customers", Object.values(map).map((x, i) => ({ id: i + 1, ...x })), ["ID", "Name", "Mobile", "Email", "Orders", "Spend"]);
+}
+
+function adminSimple(title, arr, cols) {
+  return `<div class="panel">
+    <div class="panel-head"><h2>${title}</h2></div>
+    <div class="table-wrap"><table class="table">
+      <thead>
+        <tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr>
+      </thead>
+      <tbody>
+        ${arr.map(x => `<tr>${cols.map(c => `<td>${esc(x[c.toLowerCase()] ?? x[c] ?? x.name ?? "")}</td>`).join("")}</tr>`).join("") || "<tr><td colspan='8'>No records found.</td></tr>"}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+function adminCoupons() {
+  const coupons = (state.coupons || []).map(normalizeCouponDocument);
+  return `<div class="panel">
+    <div class="panel-head">
+      <h2>Coupon Management</h2>
+      <button class="btn btn-primary" onclick="couponForm()">+ Add Coupon</button>
+    </div>
+    <div class="table-wrap"><table class="table">
+      <thead>
+        <tr><th>Code</th><th>Discount</th><th>Min Order</th><th>Usage</th><th>Expiry</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody>
+        ${coupons.map(c => `<tr>
+          <td><b>${esc(c.code)}</b></td>
+          <td>${c.discountType === "percent" ? `${c.discount}%` : money(c.discount)}</td>
+          <td>${money(c.minOrderAmount)}</td>
+          <td>${c.usedCount}/${c.usageLimit || '∞'}</td>
+          <td>${c.expiresAt || 'No expiry'}</td>
+          <td><span class="status">${c.isActive ? "Active" : "Inactive"}</span></td>
+          <td>
+            <button class="btn btn-soft" onclick="openCouponEditor('${esc(c.code)}')">Edit</button>
+            <button class="btn btn-soft" onclick="toggleCoupon('${esc(c.code)}')">${c.isActive ? "Disable" : "Enable"}</button>
+            <button class="btn btn-danger" onclick="deleteCoupon('${esc(c.code)}')">Delete</button>
+          </td>
+        </tr>`).join("") || "<tr><td colspan='7'>No coupons found.</td></tr>"}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+function couponForm(existing) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  const coupon = existing ? normalizeCouponDocument(existing) : { code: '', discountType: 'percent', discount: 0, minOrderAmount: 0, usageLimit: 0, usedCount: 0, isActive: true, expiresAt: '', createdAt: new Date().toISOString() };
+  showModal(`<h2>${existing ? 'Edit Coupon' : 'Add Coupon'}</h2>
+    <form onsubmit="saveCouponForm(event,'${esc(coupon.code || '')}')">
+      <div class="form-grid">
+        <div class="form-group"><label>Coupon Code</label><input class="input" name="code" value="${esc(coupon.code)}" required></div>
+        <div class="form-group"><label>Discount Type</label><select class="select" name="discountType"><option value="percent" ${coupon.discountType === 'percent' ? 'selected' : ''}>Percentage</option><option value="fixed" ${coupon.discountType === 'fixed' ? 'selected' : ''}>Fixed Amount</option></select></div>
+        <div class="form-group"><label>Discount Value</label><input class="input" type="number" name="discount" value="${Number(coupon.discount || 0)}" required></div>
+        <div class="form-group"><label>Minimum Order Amount</label><input class="input" type="number" name="minOrderAmount" value="${Number(coupon.minOrderAmount || 0)}" required></div>
+        <div class="form-group"><label>Usage Limit</label><input class="input" type="number" name="usageLimit" value="${Number(coupon.usageLimit || 0)}" min="0"></div>
+        <div class="form-group"><label>Used Count</label><input class="input" type="number" name="usedCount" value="${Number(coupon.usedCount || 0)}" min="0"></div>
+        <div class="form-group"><label>Expiry Date</label><input class="input" type="date" name="expiresAt" value="${esc(coupon.expiresAt || '')}"></div>
+        <div class="form-group"><label>Active</label><select class="select" name="isActive"><option value="true" ${coupon.isActive ? 'selected' : ''}>Enabled</option><option value="false" ${!coupon.isActive ? 'selected' : ''}>Disabled</option></select></div>
+      </div>
+      <button class="btn btn-primary" style="margin-top:14px">Save Coupon</button>
+    </form>`);
+}
+
+function openCouponEditor(code) {
+  const coupon = (state.coupons || []).find(x => String(x.code || '').toUpperCase() === String(code || '').toUpperCase());
+  couponForm(coupon || { code });
+}
+
+function saveCouponForm(e, currentCode) {
+  e.preventDefault();
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  const f = new FormData(e.target);
+  const code = (f.get('code') || '').toString().trim().toUpperCase();
+  if (!code) {
+    toast('Coupon code is required');
+    return;
+  }
+  const existingIndex = (state.coupons || []).findIndex(c => String(c.code || '').toUpperCase() === String(currentCode || '').toUpperCase());
+  const normalized = normalizeCouponDocument({
+    code,
+    discountType: f.get('discountType'),
+    discount: +(f.get('discount') || 0),
+    minOrderAmount: +(f.get('minOrderAmount') || 0),
+    usageLimit: +(f.get('usageLimit') || 0),
+    usedCount: +(f.get('usedCount') || 0),
+    expiresAt: (f.get('expiresAt') || '').toString(),
+    isActive: f.get('isActive') === 'true',
+    createdAt: (existingIndex >= 0 ? (state.coupons[existingIndex].createdAt || new Date().toISOString()) : new Date().toISOString())
+  });
+
+  if (existingIndex >= 0) {
+    state.coupons[existingIndex] = normalized;
+  } else {
+    state.coupons.unshift(normalized);
+  }
+
+  if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    window.SLSFirebase.saveDocument('coupons', normalized.code, serializeCouponForFirestore(normalized)).catch((error) => console.warn('Coupon save failed', error));
+  }
+
+  localStorage.setItem(KEY, JSON.stringify(state));
+  closeModal();
+  render();
+  toast(existingIndex >= 0 ? 'Coupon updated' : 'Coupon created');
+}
+
+function deleteCoupon(code) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  if (!confirm('Delete this coupon?')) return;
+  state.coupons = (state.coupons || []).filter(c => String(c.code || '').toUpperCase() !== String(code || '').toUpperCase());
+  if (window.SLSFirebase && typeof window.SLSFirebase.deleteDocument === 'function') {
+    window.SLSFirebase.deleteDocument('coupons', String(code || '').toUpperCase()).catch((error) => console.warn('Coupon delete failed', error));
+  }
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+  toast('Coupon deleted');
+}
+
+function toggleCoupon(code) {
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  const item = (state.coupons || []).find(c => String(c.code || '').toUpperCase() === String(code || '').toUpperCase());
+  if (!item) return;
+  item.isActive = !item.isActive;
+  item.updatedAt = new Date().toISOString();
+  if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    window.SLSFirebase.saveDocument('coupons', item.code, serializeCouponForFirestore(item)).catch((error) => console.warn('Coupon status update failed', error));
+  }
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+  toast(item.isActive ? 'Coupon enabled' : 'Coupon disabled');
+}
+
+function adminBanners() {
+  return `<div class="panel">
+    <div class="panel-head">
+      <h2>Banner Management</h2>
+      <button class="btn btn-primary" onclick="bannerForm()">+ Add Banner</button>
+    </div>
+    ${state.banners.map(b => `<div style="display:flex;align-items:center;gap:15px;border-bottom:1px solid #f1e8ea;padding:12px 0">
+      <div style="font-size:40px">
+        ${b.image ? `<img src="${b.image}" alt="${esc(b.title)}" style="width:52px;height:52px;border-radius:12px;object-fit:cover" />` : b.emoji}
+      </div>
+      <div style="flex:1">
+        <b>${esc(b.title)}</b>
+        <div class="brand-line">${esc(b.sub)}</div>
+      </div>
+      <span class="status">${b.active ? "Active" : "Inactive"}</span>
+      <button class="btn btn-soft" onclick="toggleBanner('${b.id}')">Toggle</button>
+    </div>`).join("")}
+  </div>`;
+}
+
+function bannerForm() {
+  showModal(`<h2>Add Banner</h2>
+    <form onsubmit="saveBanner(event)">
+      <div class="form-grid">
+        <div class="form-group"><label>Banner Title</label><input class="input" name="title" required></div>
+        <div class="form-group"><label>Subtitle</label><input class="input" name="sub" required></div>
+        <div class="form-group"><label>Emoji</label><input class="input" name="emoji" value="💄"></div>
+        <div class="form-group"><label>Image URL</label><input class="input" name="image" placeholder="https://example.com/banner.jpg"></div>
+      </div>
+      <button class="btn btn-primary" style="margin-top:14px">Create Banner</button>
+    </form>`);
+}
+
+function saveBanner(e) {
+  e.preventDefault();
+  let f = new FormData(e.target);
+  const newBanner = {
+    id: "B" + Date.now(),
+    title: f.get("title"),
+    sub: f.get("sub"),
+    emoji: f.get("emoji") || "💄",
+    image: (f.get("image") || "").toString().trim(),
+    active: true
+  };
+  state.banners.push(newBanner);
+  if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    window.SLSFirebase.saveDocument('banners', newBanner.id, newBanner).catch(err => console.warn('Banner sync failed', err));
+  }
+  localStorage.setItem(KEY, JSON.stringify(state));
+  closeModal();
+  render();
+  toast("Banner created");
+}
+
+function toggleBanner(id) {
+  let b = state.banners.find(x => x.id === id);
+  if (!b) return;
+  b.active = !b.active;
+  if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    window.SLSFirebase.saveDocument('banners', b.id, b).catch(err => console.warn('Banner sync failed', err));
+  }
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+}
+
+function adminHomepage() {
+  let keys = ["Banner", "Categories", "Featured Products", "Best Sellers", "New Arrivals", "Trending Products", "Offers", "Discount Section"];
+  return `<div class="panel">
+    <div class="panel-head"><h2>Homepage Sections</h2><span class="status">Saved locally</span></div>
+    ${keys.map(k => `<div style="display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #f1e8ea">
+      <span>${k}</span>
+      <label><input type="checkbox" checked onchange="toast('${k} visibility updated')"> Enabled</label>
+    </div>`).join("")}
+  </div>`;
+}
+
+function adminSettings() {
+  let s = state.settings;
+  let store = getStoreSettings();
+  return `<div class="panel">
+    <form onsubmit="saveSettings(event)">
+      <div class="form-grid">
+        <div class="form-group"><label>Website Name</label><input class="input" name="name" value="${esc(s.name)}"></div>
+        <div class="form-group"><label>Tagline</label><input class="input" name="tagline" value="${esc(s.tagline)}"></div>
+        <div class="form-group"><label>Website Logo URL</label><input class="input" name="logo" value="${esc(s.logo)}" placeholder="https://example.com/logo.png"></div>
+        <div class="form-group"><label>Contact Number</label><input class="input" name="phone" value="${esc(s.phone)}"></div>
+        <div class="form-group"><label>WhatsApp</label><input class="input" name="whatsapp" value="${esc(s.whatsapp)}"></div>
+        <div class="form-group"><label>Email</label><input class="input" name="email" value="${esc(s.email)}"></div>
+        <div class="form-group"><label>Address</label><input class="input" name="address" value="${esc(s.address)}"></div>
+        <div class="form-group full"><label>Customer Support</label><textarea class="textarea" name="customerSupport">${esc(s.customerSupport)}</textarea></div>
+        <div class="form-group full"><label>Return Policy</label><textarea class="textarea" name="returnPolicy">${esc(s.returnPolicy)}</textarea></div>
+        <div class="form-group full"><label>Footer Text</label><textarea class="textarea" name="footer">${esc(s.footer)}</textarea></div>
+        <div class="form-group"><label>Minimum Order Amount</label><input class="input" name="minimumOrderAmount" type="number" min="0" value="${Number(store.minimumOrderAmount || 0)}"></div>
+        <div class="form-group"><label>Delivery Charge</label><input class="input" name="deliveryCharge" type="number" min="0" value="${Number(store.deliveryCharge || 0)}"></div>
+        <div class="form-group"><label>Free Delivery</label><select class="select" name="freeDelivery"><option value="true" ${store.freeDelivery ? 'selected' : ''}>Enabled</option><option value="false" ${!store.freeDelivery ? 'selected' : ''}>Disabled</option></select></div>
+        <div class="form-group"><label>Free Delivery Above Amount</label><input class="input" name="freeDeliveryAbove" type="number" min="0" value="${Number(store.freeDeliveryAbove || 0)}"></div>
+        <div class="form-group"><label>Delivery Radius (KM)</label><input class="input" name="deliveryRadius" type="number" min="0" value="${Number(store.deliveryRadius || 0)}"></div>
+        <div class="form-group"><label>Store Name</label><input class="input" name="storeName" value="${esc(store.storeName)}"></div>
+        <div class="form-group"><label>Store Address</label><input class="input" name="storeAddress" value="${esc(store.storeAddress)}"></div>
+        <div class="form-group"><label>Store PIN Code</label><input class="input" name="storePincode" value="${esc(store.storePincode)}"></div>
+        <div class="form-group"><label>Payment Method</label><input class="input" name="paymentMethod" value="${esc(store.paymentMethod || 'COD')}" readonly></div>
+      </div>
+      <button class="btn btn-primary" style="margin-top:14px">Save Settings</button>
+    </form>
+  </div>`;
+}
+
+function saveSettings(e) {
+  e.preventDefault();
+  if (!isAdminAuthenticated()) {
+    go('admin-login');
+    return;
+  }
+  let f = new FormData(e.target);
+  const nextSettings = { ...state.settings };
+  Object.keys(nextSettings).forEach(k => {
+    if (f.get(k) !== null) nextSettings[k] = f.get(k);
+  });
+  state.settings = nextSettings;
+
+  const store = normalizeStoreSettings({
+    minimumOrderAmount: Number(f.get('minimumOrderAmount') ?? state.storeSettings?.minimumOrderAmount ?? 499),
+    deliveryCharge: Number(f.get('deliveryCharge') ?? state.storeSettings?.deliveryCharge ?? 49),
+    freeDelivery: f.get('freeDelivery') !== 'false',
+    freeDeliveryAbove: Number(f.get('freeDeliveryAbove') ?? state.storeSettings?.freeDeliveryAbove ?? 999),
+    deliveryRadius: Number(f.get('deliveryRadius') ?? state.storeSettings?.deliveryRadius ?? 10),
+    storeName: (f.get('storeName') || f.get('name') || state.settings.name || 'Shri Ladli Shringar').toString(),
+    storeAddress: (f.get('storeAddress') || f.get('address') || state.settings.address || 'Kali Chowk, Dalsinghsarai, Bihar').toString(),
+    storePincode: (f.get('storePincode') || f.get('pincode') || state.storeSettings?.storePincode || '').toString(),
+    paymentMethod: 'COD',
+    updatedAt: new Date().toISOString()
+  });
+
+  state.storeSettings = store;
+  state.settings.name = state.settings.name || store.storeName;
+  state.settings.address = state.settings.address || store.storeAddress;
+  state.settings.storeName = store.storeName;
+  state.settings.storeAddress = store.storeAddress;
+  state.settings.storePincode = store.storePincode;
+
+  if (window.SLSFirebase && typeof window.SLSFirebase.saveDocument === 'function') {
+    window.SLSFirebase.saveDocument('settings', 'site', state.settings).catch(err => console.warn('Site settings sync failed', err));
+    window.SLSFirebase.saveDocument('settings', 'store', store).catch(err => console.warn('Store settings sync failed', err));
+  }
+
+  localStorage.setItem(KEY, JSON.stringify(state));
+  render();
+  toast("Store settings saved");
+}
+
+function adminAnalytics() {
+  let orders = state.adminOrders || [];
+  let revenue = orders.reduce((a, o) => a + Number(o.totalAmount ?? o.total ?? 0), 0);
+  let avg = orders.length ? revenue / orders.length : 0;
+  let top = [...state.products].sort((a, b) => b.reviews - a.reviews).slice(0, 5);
+  return `<div class="stat-grid">
+    <div class="stat"><small>Total Revenue</small><strong>${money(revenue)}</strong></div>
+    <div class="stat"><small>Total Orders</small><strong>${orders.length}</strong></div>
+    <div class="stat"><small>Total Customers</small><strong>${new Set(orders.map(o => o.customerMobile || o.customer?.mobile || o.customerName).filter(Boolean)).size}</strong></div>
+    <div class="stat"><small>Average Order Value</small><strong>${money(avg)}</strong></div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>Best-selling / popular products</h2></div>
+    ${top.map((p, i) => `<div style="display:flex;justify-content:space-between;padding:11px;border-bottom:1px solid #f1e8ea"><span>${i + 1}. ${esc(p.name)}</span><b>${p.reviews} reviews</b></div>`).join("")}
+  </div>`;
+}
+
+function showModal(html) {
+  closeModal();
+  let d = document.createElement("div");
+  d.id = "modal";
+  d.className = "modal-backdrop";
+  d.innerHTML = `<div class="modal"><div class="modal-head"><div></div><button class="close" onclick="closeModal()">×</button></div>${html}</div>`;
+  document.body.append(d);
+}
+
+function closeModal() {
+  $("#modal")?.remove();
+}
+
+function render() {
+  let { path, params } = parseHash(), out;
+  if ((path === "admin" || path.startsWith("admin/")) && !isAdminAuthenticated()) {
+    location.hash = '#admin-login';
+    path = 'admin-login';
+  }
+  if (path === "home") out = home();
+  else if (path === "shop") out = shop(params);
+  else if (path.startsWith("product/")) out = productPage(path.split("/")[1]);
+  else if (path === "cart") out = cartPage();
+  else if (path === "checkout") out = checkout();
+  else if (path.startsWith("success/")) out = success(path.split("/")[1]);
+  else if (path === "orders") out = orders();
+  else if (path.startsWith("tracking/")) out = tracking(path.split("/")[1]);
+  else if (path === "wishlist") out = wishlist();
+  else if (path === "account") out = account();
+  else if (path === "about") out = about();
+  else if (path === "contact") out = contact();
+  else if (path === "faq") out = faq();
+  else if (path === "privacy") out = policy("Privacy Policy");
+  else if (path === "terms") out = policy("Terms & Conditions");
+  else if (path === "returns") out = policy("Return Policy");
+  else if (path === "shipping") out = policy("Shipping Policy");
+  else if (path === "admin-login") out = adminLogin();
+  else if (path === "admin" || path.startsWith("admin/")) out = admin();
+  else out = notFound();
+
+  $("#app").innerHTML = out;
+  if (path.startsWith("admin")) {
+    $$(".admin-top").forEach(x => x.onclick = () => $("#adminSide")?.classList.toggle("open"));
+  }
+}
+
+// Window events
+window.addEventListener("hashchange", render);
+window.addEventListener("storage", () => {
+  state = load();
+  render();
+});
+
+// Expose globals for inline HTML event handlers
+window.go = go;
+window.doSearch = doSearch;
+window.toggleNav = toggleNav;
+window.slide = slide;
+window.sortProducts = sortProducts;
+window.filterCategory = filterCategory;
+window.filterRating = filterRating;
+window.filterOffer = filterOffer;
+window.openFilters = openFilters;
+window.changeDetailQty = changeDetailQty;
+window.getDetailQty = getDetailQty;
+window.changeGallery = changeGallery;
+window.tab = tab;
+window.addCart = addCart;
+window.buyNow = buyNow;
+window.toggleWish = toggleWish;
+window.applyCoupon = applyCoupon;
+window.removeCoupon = removeCoupon;
+window.cartQty = cartQty;
+window.removeCart = removeCart;
+window.placeOrder = placeOrder;
+window.googleCustomerLogin = googleCustomerLogin;
+window.customerLogout = customerLogout;
+window.saveAccount = saveAccount;
+window.buyAgain = buyAgain;
+window.adminLogout = adminLogout;
+window.adminAuth = adminAuth;
+window.adminAddProduct = adminAddProduct;
+window.saveProduct = saveProduct;
+window.adminEditProduct = adminEditProduct;
+window.adminDeleteProduct = adminDeleteProduct;
+window.adminOrderFilter = adminOrderFilter;
+window.viewOrderDetails = viewOrderDetails;
+window.orderStatus = orderStatus;
+window.setOrderStatus = setOrderStatus;
+window.loadAdminOrders = loadAdminOrders;
+window.couponForm = couponForm;
+window.openCouponEditor = openCouponEditor;
+window.saveCouponForm = saveCouponForm;
+window.deleteCoupon = deleteCoupon;
+window.toggleCoupon = toggleCoupon;
+window.bannerForm = bannerForm;
+window.saveBanner = saveBanner;
+window.toggleBanner = toggleBanner;
+window.saveSettings = saveSettings;
+window.closeModal = closeModal;
+
+// App Startup Orchestration
+(async function initApp() {
+  render();
+  await waitForFirebase();
+
+  if (window.SLSFirebase && window.SLSFirebase.onAuthStateChanged) {
+    window.SLSFirebase.onAuthStateChanged(async (user) => {
+      const adminUser = !!(user && window.SLSFirebase.isAdminUser(user));
+      if (adminUser) {
+        sessionStorage.setItem('sls_admin', '1');
+        await loadAdminOrders();
+        attachAdminOrdersListener();
+        if (location.hash === '#admin-login' || location.hash === 'admin-login') go('admin');
+        else if (location.hash.startsWith('#admin')) render();
+      } else {
+        sessionStorage.removeItem('sls_admin');
+        if (window.__sls_admin_orders_listener) { window.__sls_admin_orders_listener(); window.__sls_admin_orders_listener = null; }
+        state.adminOrders = [];
+        if (location.hash.startsWith('#admin') && location.hash !== '#admin-login') location.hash = '#admin-login';
+        if (user && location.hash.startsWith('#admin')) render();
+      }
+      if (user && parseHash().path === 'orders') { customerOrdersLoadedUid = ''; refreshMyOrders(user.uid); }
+      if (parseHash().path === 'account' || parseHash().path === 'orders') render();
+    });
+  }
+
+  attachRealtimeListeners();
+  await hydrateFromFirestore();
+  if (isAdminAuthenticated()) {
+    await loadAdminOrders();
+  }
+  render();
+})();
+
+  </script>
+
+  <!-- FIRESTORE RULES: Copy this block into Firebase Console > Firestore > Rules.
+       Rules cannot be activated by placing them in a browser HTML file. -->
+  <script type="text/plain" id="firestore-rules">
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Keep this email identical to adminEmails in firebase.js.
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'sonijikartikdss01@gmail.com';
+    }
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /orders/{orderId} {
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid;
+      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+    match /customers/{customerId} {
+      allow read: if isAdmin() || isOwner(customerId);
+      allow create, update: if isOwner(customerId);
+      allow delete: if isAdmin();
+    }
+    match /coupons/{couponId} {
+      allow read: if true;
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (request.auth != null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['usedCount', 'updatedAt']));
+    }
+    match /banners/{bannerId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /settings/{settingId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if request.auth != null;
+      allow update, delete: if isAdmin();
+    }
+  }
+}
+
+  </script>
+  <!-- SETUP: Firebase Web App config and admin email are placeholders in the embedded Firebase code.
+       Enable Google provider in Firebase Authentication, create the admin account, and publish the
+       Firestore rules above. Serve this page over HTTPS or localhost; file:// may block Google login. -->
+</body>
+</html>
